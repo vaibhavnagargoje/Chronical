@@ -1,0 +1,13 @@
+# Extra dependencies for building the knowledge index (knowledge app: bge-m3 embeddings).
+# Only needed where `manage.py kb_build` (and later the index worker / embedding server) runs.
+#
+# 1. Install torch for the platform first:
+#      GPU (local, NVIDIA):  pip install torch==2.11.0 --index-url https://download.pytorch.org/whl/cu128
+#      CPU (VPS):            pip install torch==2.11.0 --index-url https://download.pytorch.org/whl/cpu
+# 2. Then:                   pip install -r requirements.txt -r requirements-ml.txt
+#
+# The bge-m3 model (~2.3 GB) downloads to the Hugging Face cache on first use.
+sentence-transformers==6.1.0
+transformers==5.20.2
+tokenizers==0.23.3
+huggingface-hub==1.33.0

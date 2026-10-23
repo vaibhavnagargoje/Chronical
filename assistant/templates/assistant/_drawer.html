@@ -1,0 +1,101 @@
+{% load static %}
+{% if enabled %}
+<link rel="stylesheet" href="{% static 'assistant/css/ask.css' %}">
+<div id="aid-root" class="aid-root"
+     data-chat-url="{{ chat_url }}"
+     data-csrf="{{ csrf_token }}"
+     data-state="{{ state.slug }}"
+     data-district="{{ district.slug }}"
+     data-district-name="{{ district.name }}"
+     data-app="{{ app }}"
+     data-chapter="{{ chapter.slug }}"
+     data-logo="{% static 'img/cka-icon-logo.png' %}">
+
+  <button type="button" class="aid-launcher" data-aid-open aria-controls="aid-drawer" aria-expanded="false">
+    <span class="aid-launcher-logo"><img src="{% static 'img/cka-icon-logo.png' %}" alt="" width="25" height="16"></span>
+    <span>Ask IndianDistricts</span>
+  </button>
+
+  <aside id="aid-drawer" class="aid-drawer" aria-label="Ask IndianDistricts">
+    <header class="aid-header">
+      <img class="aid-logo" src="{% static 'img/cka-icon-logo.png' %}" alt="" width="34" height="22">
+      <div class="aid-heading">
+        <h2>Ask IndianDistricts</h2>
+        <span class="aid-beta">Beta</span>
+      </div>
+      <button type="button" class="aid-icon-btn" data-aid-new title="New chat" aria-label="New chat">
+        <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M19 13h-6v6h-2v-6H5v-2h6V5h2v6h6z"/></svg>
+      </button>
+      <button type="button" class="aid-icon-btn" data-aid-close title="Close" aria-label="Close">
+        <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M18.3 5.7 12 12l6.3 6.3-1.4 1.4L10.6 13.4 4.3 19.7l-1.4-1.4L9.2 12 2.9 5.7l1.4-1.4 6.3 6.3 6.3-6.3z"/></svg>
+      </button>
+    </header>
+
+    <div class="aid-scope">
+      <span class="aid-scope-label">Search in</span>
+      {% if district %}
+        <div class="aid-segment" role="radiogroup" aria-label="Search in">
+          <button type="button" role="radio" class="aid-seg" data-scope="district" aria-checked="true">
+            <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>
+            <span>{{ district.name }}</span>
+          </button>
+          <button type="button" role="radio" class="aid-seg" data-scope="all" aria-checked="false">
+            <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm6.9 6h-2.9a15.7 15.7 0 0 0-1.4-3.6A8 8 0 0 1 18.9 8zM12 4a14 14 0 0 1 1.9 4h-3.8A14 14 0 0 1 12 4zM4.3 14a8.2 8.2 0 0 1 0-4h3.3a16.5 16.5 0 0 0 0 4zm.8 2h2.9a15.7 15.7 0 0 0 1.4 3.6A8 8 0 0 1 5.1 16zM8 8H5.1a8 8 0 0 1 4.3-3.6A15.7 15.7 0 0 0 8 8zm4 12a14 14 0 0 1-1.9-4h3.8A14 14 0 0 1 12 20zm2.3-6H9.7a14.7 14.7 0 0 1 0-4h4.6a14.7 14.7 0 0 1 0 4zm.3 5.6a15.7 15.7 0 0 0 1.4-3.6h2.9a8 8 0 0 1-4.3 3.6zm1.8-5.6a16.5 16.5 0 0 0 0-4h3.3a8.2 8.2 0 0 1 0 4z"/></svg>
+            <span>All</span>
+          </button>
+        </div>
+      {% else %}
+        <span class="aid-scope-fixed">
+          <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm6.9 6h-2.9a15.7 15.7 0 0 0-1.4-3.6A8 8 0 0 1 18.9 8zM12 4a14 14 0 0 1 1.9 4h-3.8A14 14 0 0 1 12 4zM4.3 14a8.2 8.2 0 0 1 0-4h3.3a16.5 16.5 0 0 0 0 4zm.8 2h2.9a15.7 15.7 0 0 0 1.4 3.6A8 8 0 0 1 5.1 16zM8 8H5.1a8 8 0 0 1 4.3-3.6A15.7 15.7 0 0 0 8 8zm4 12a14 14 0 0 1-1.9-4h3.8A14 14 0 0 1 12 20zm2.3-6H9.7a14.7 14.7 0 0 1 0-4h4.6a14.7 14.7 0 0 1 0 4zm.3 5.6a15.7 15.7 0 0 0 1.4-3.6h2.9a8 8 0 0 1-4.3 3.6zm1.8-5.6a16.5 16.5 0 0 0 0-4h3.3a8.2 8.2 0 0 1 0 4z"/></svg>
+          All districts
+        </span>
+      {% endif %}
+    </div>
+
+    <div class="aid-body" data-aid-scroll>
+      <div class="aid-welcome" data-aid-welcome>
+        <div class="aid-msg aid-msg-bot">
+          <span class="aid-avatar"><img src="{% static 'img/cka-icon-logo.png' %}" alt=""></span>
+          <div class="aid-bot-body"><div class="aid-bubble-bot">Hi! {{ welcome }}</div></div>
+        </div>
+        {% if suggestions %}
+          <div class="aid-suggest-title">Try asking</div>
+          <div class="aid-suggest-list">
+            {% for question in suggestions %}
+              <button type="button" class="aid-chip aid-chip-block" data-aid-ask>{{ question }}</button>
+            {% endfor %}
+          </div>
+        {% endif %}
+      </div>
+      <div class="aid-messages" data-aid-messages aria-live="polite"></div>
+    </div>
+
+    <form class="aid-composer" data-aid-form>
+      <input type="text" maxlength="500" autocomplete="off" data-aid-input
+             placeholder="{% if district %}Ask about {{ district.name }}…{% else %}Ask about any district…{% endif %}" aria-label="Your question">
+      <button type="submit" class="aid-send" aria-label="Send">
+        <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M3.4 20.4 21 12 3.4 3.6 3.4 10l12.6 2-12.6 2z"/></svg>
+      </button>
+    </form>
+    <p class="aid-disclaimer">Answers are based only on IndianDistricts datasets.</p>
+  </aside>
+
+  <script>
+    // Reopen an open panel before the page paints, without replaying the slide-in
+    (function () {
+      try {
+        var saved = JSON.parse(sessionStorage.getItem('aid:chat') || 'null');
+        if (saved && saved.open && window.innerWidth > 640) {
+          var nav = document.querySelector('nav.sticky, header.sticky, .sticky.top-0');
+          if (nav) {
+            document.getElementById('aid-root').style.setProperty(
+              '--aid-top', Math.max(0, Math.round(nav.getBoundingClientRect().bottom)) + 'px');
+          }
+          document.documentElement.classList.add('aid-open', 'aid-no-anim');
+        }
+      } catch (e) { /* storage unavailable */ }
+    })();
+  </script>
+</div>
+<script src="{% static 'assistant/js/ask.js' %}" defer></script>
+{% endif %}

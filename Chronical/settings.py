@@ -72,8 +72,10 @@ INSTALLED_APPS = [
     'importdata',
     'admindashboard',
     'footersection',
+    'knowledge',
+    'assistant',
 
-    'adminsortable2', 
+    'adminsortable2',
     'polymorphic',
     'imagekit',
 
@@ -289,3 +291,34 @@ EMAIL_HOST_PASSWORD = os.getenv('EMAIL_HOST_PASSWORD')
 
 DATA_UPLOAD_MAX_NUMBER_FIELDS = 5000
 DATA_UPLOAD_MAX_NUMBER_FILES = 1000 
+
+# Knowledge index for Ask IndianDistricts (knowledge app): Qdrant + bge-m3 embeddings
+KNOWLEDGE = {
+    'QDRANT_URL': os.getenv('QDRANT_URL', 'http://127.0.0.1:6333'),
+    'QDRANT_API_KEY': os.getenv('QDRANT_API_KEY') or None,
+    'COLLECTION_ALIAS': os.getenv('KB_COLLECTION_ALIAS', 'id_chunks'),
+    'COLLECTION_VERSION': os.getenv('KB_COLLECTION_VERSION', 'v1'),
+    'EMBED_MODEL': os.getenv('KB_EMBED_MODEL', 'BAAI/bge-m3'),
+    'EMBED_DEVICE': os.getenv('KB_EMBED_DEVICE', 'auto'),  # 'auto' | 'cuda' | 'cpu'
+    'EMBED_BATCH_SIZE': int(os.getenv('KB_EMBED_BATCH_SIZE', '8')),
+    'EMBED_MAX_LENGTH': int(os.getenv('KB_EMBED_MAX_LENGTH', '1024')),
+    # Half precision only helps on GPUs with tensor cores; it is 5x slower on a Quadro T2000
+    'EMBED_FP16': os.getenv('KB_EMBED_FP16', 'false').lower() == 'true',
+}
+
+# Ask IndianDistricts chatbot (assistant app): answers only from the knowledge index and chart data
+ASSISTANT = {
+    'ENABLED': os.getenv('ASSISTANT_ENABLED', 'true').lower() == 'true',
+    'AUDIENCE': os.getenv('ASSISTANT_AUDIENCE', 'public'),  # 'public' | 'staff'
+    'GEMINI_API_KEY': (os.getenv('GEMINI_API_KEY') or '').strip().strip('"\''),
+    'LLM_MODEL': os.getenv('ASSISTANT_LLM_MODEL', 'gemini-3.5-flash-lite'),
+    # Tried in order when the main model is overloaded (comma-separated in .env)
+    'LLM_FALLBACK_MODELS': [m.strip() for m in os.getenv(
+        'ASSISTANT_LLM_FALLBACK_MODELS', 'gemini-3.1-flash-lite,gemini-3.5-flash').split(',') if m.strip()],
+    'LLM_THINKING_LEVEL': os.getenv('ASSISTANT_LLM_THINKING_LEVEL') or None,  # e.g. 'low' for thinking models
+    'LLM_TIMEOUT_SECONDS': int(os.getenv('ASSISTANT_LLM_TIMEOUT_SECONDS', '25')),  # then the fallback model
+    'MAX_ANSWER_SECONDS': int(os.getenv('ASSISTANT_MAX_ANSWER_SECONDS', '60')),  # whole answer, all model calls
+    'MIN_SIMILARITY': float(os.getenv('ASSISTANT_MIN_SIMILARITY', '0.45')),  # below this: "not covered", no LLM call
+    'MAX_TOOL_ROUNDS': 4,
+    'HISTORY_TURNS': 6,
+}

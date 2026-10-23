@@ -370,5 +370,7 @@ document.addEventListener('DOMContentLoaded', () => {
     <script src="{% static 'home/js/side-panel.js' %}"></script>
 {% endblock extra_scripts %}
 
+{% load assistant_tags %}
+{% ask_indiandistricts district=district %}
 
 {% endblock content %}
