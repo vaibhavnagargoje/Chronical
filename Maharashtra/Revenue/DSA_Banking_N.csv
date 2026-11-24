@@ -139,6 +139,48 @@ Year,District,Taluka,Towns and cities where banks have offices,Classified Banks,
 2021,Ahilyanagar,Srigonda,33.0,13,42.0
 2021,Ahilyanagar,Karjat,17.0,7,27.0
 2021,Ahilyanagar,Jamkhed,14.0,7,20.0
+2022,Ahilyanagar,Akole,26.0,6,35.0
+2022,Ahilyanagar,Sangamner,39.0,22,74.0
+2022,Ahilyanagar,Kopargaon,34.0,13,40.0
+2022,Ahilyanagar,Rahata,30.0,25,55.0
+2022,Ahilyanagar,Srirampur,22.0,16,35.0
+2022,Ahilyanagar,Nevasa,29.0,9,34.0
+2022,Ahilyanagar,Shevgaon,22.0,6,27.0
+2022,Ahilyanagar,Pathardi,20.0,9,26.0
+2022,Ahilyanagar,Nagar,37.0,31,115.0
+2022,Ahilyanagar,Rahuri,34.0,11,43.0
+2022,Ahilyanagar,Parner,38.0,8,45.0
+2022,Ahilyanagar,Srigonda,33.0,13,45.0
+2022,Ahilyanagar,Karjat,17.0,7,29.0
+2022,Ahilyanagar,Jamkhed,14.0,7,22.0
+2023,Ahilyanagar,Akole,26.0,6,35.0
+2023,Ahilyanagar,Sangamner,39.0,22,74.0
+2023,Ahilyanagar,Kopargaon,34.0,13,40.0
+2023,Ahilyanagar,Rahata,30.0,25,55.0
+2023,Ahilyanagar,Srirampur,22.0,16,35.0
+2023,Ahilyanagar,Nevasa,29.0,9,34.0
+2023,Ahilyanagar,Shevgaon,22.0,6,27.0
+2023,Ahilyanagar,Pathardi,20.0,9,26.0
+2023,Ahilyanagar,Nagar,37.0,31,115.0
+2023,Ahilyanagar,Rahuri,34.0,11,43.0
+2023,Ahilyanagar,Parner,38.0,8,45.0
+2023,Ahilyanagar,Srigonda,33.0,13,45.0
+2023,Ahilyanagar,Karjat,17.0,7,29.0
+2023,Ahilyanagar,Jamkhed,14.0,7,22.0
+2024,Ahilyanagar,Akole,27.0,14,46.0
+2024,Ahilyanagar,Sangamner,15.0,11,26.0
+2024,Ahilyanagar,Kopargaon,19.0,9,33.0
+2024,Ahilyanagar,Rahata,36.0,19,48.0
+2024,Ahilyanagar,Srirampur,38.0,31,153.0
+2024,Ahilyanagar,Nevasa,31.0,13,54.0
+2024,Ahilyanagar,Shevgaon,39.0,11,48.0
+2024,Ahilyanagar,Pathardi,22.0,12,30.0
+2024,Ahilyanagar,Nagar,35.0,21,59.0
+2024,Ahilyanagar,Rahuri,36.0,15,49.0
+2024,Ahilyanagar,Parner,42.0,23,91.0
+2024,Ahilyanagar,Srigonda,25.0,12,35.0
+2024,Ahilyanagar,Karjat,34.0,16,49.0
+2024,Ahilyanagar,Jamkhed,29.0,20,47.0
 2012,Akola,Telhara,20.0,8,20.0
 2012,Akola,Akot,24.0,11,24.0
 2012,Akola,Balapur,19.0,6,19.0
@@ -203,6 +245,27 @@ Year,District,Taluka,Towns and cities where banks have offices,Classified Banks,
 2021,Akola,Murtijapur,22.0,12,22.0
 2021,Akola,Patur,12.0,4,12.0
 2021,Akola,Barshitakali,9.0,5,9.0
+2022,Akola,Telhara,22.0,10,22.0
+2022,Akola,Akot,32.0,16,32.0
+2022,Akola,Balapur,22.0,8,22.0
+2022,Akola,Akola,102.0,58,102.0
+2022,Akola,Murtijapur,22.0,12,22.0
+2022,Akola,Patur,13.0,4,13.0
+2022,Akola,Barshitakali,13.0,5,13.0
+2023,Akola,Telhara,9.0,7,22.0
+2023,Akola,Akot,13.0,14,32.0
+2023,Akola,Balapur,10.0,5,22.0
+2023,Akola,Akola,20.0,27,104.0
+2023,Akola,Murtijapur,7.0,13,23.0
+2023,Akola,Patur,5.0,6,13.0
+2023,Akola,Barshitakali,6.0,5,13.0
+2024,Akola,Telhara,9.0,7,22.0
+2024,Akola,Akot,13.0,14,32.0
+2024,Akola,Balapur,10.0,5,22.0
+2024,Akola,Akola,20.0,27,104.0
+2024,Akola,Murtijapur,7.0,13,23.0
+2024,Akola,Patur,5.0,6,13.0
+2024,Akola,Barshitakali,6.0,5,13.0
 2012,Amravati,Dharani,6.0,6,8.0
 2012,Amravati,Chikhraldara,5.0,5,8.0
 2012,Amravati,Anjangaon Su,10.0,10,17.0
@@ -343,6 +406,48 @@ Year,District,Taluka,Towns and cities where banks have offices,Classified Banks,
 2021,Amravati,Nandgaon Kh,15.0,7,15.0
 2021,Amravati,Chandur Railway,13.0,5,13.0
 2021,Amravati,Dhamangaon Re,18.0,7,18.0
+2022,Amravati,Dharani,8.0,4,8.0
+2022,Amravati,Chikhraldara,8.0,5,8.0
+2022,Amravati,Anjangaon Su,19.0,9,19.0
+2022,Amravati,Achalpur,32.0,14,32.0
+2022,Amravati,Chandurbazar,25.0,9,25.0
+2022,Amravati,Morshi,26.0,7,26.0
+2022,Amravati,Warud,33.0,12,33.0
+2022,Amravati,Tivas,18.0,8,18.0
+2022,Amravati,Amravati,112.0,27,112.0
+2022,Amravati,Bhatkuli,14.0,5,14.0
+2022,Amravati,Daryapur,23.0,6,23.0
+2022,Amravati,Nandgaon Kh,15.0,7,15.0
+2022,Amravati,Chandur Railway,13.0,5,13.0
+2022,Amravati,Dhamangaon Re,18.0,7,18.0
+2023,Amravati,Dharani,5.0,4,8.0
+2023,Amravati,Chikhraldara,6.0,5,8.0
+2023,Amravati,Anjangaon Su,8.0,9,19.0
+2023,Amravati,Achalpur,8.0,14,32.0
+2023,Amravati,Chandurbazar,11.0,9,26.0
+2023,Amravati,Morshi,11.0,7,27.0
+2023,Amravati,Warud,12.0,12,33.0
+2023,Amravati,Tivas,11.0,8,18.0
+2023,Amravati,Amravati,10.0,27,111.0
+2023,Amravati,Bhatkuli,8.0,5,14.0
+2023,Amravati,Daryapur,16.0,6,23.0
+2023,Amravati,Nandgaon Kh,9.0,7,15.0
+2023,Amravati,Chandur Railway,6.0,5,13.0
+2023,Amravati,Dhamangaon Re,8.0,7,18.0
+2024,Amravati,Dharani,5.0,4,8.0
+2024,Amravati,Chikhraldara,6.0,5,8.0
+2024,Amravati,Anjangaon Su,8.0,9,19.0
+2024,Amravati,Achalpur,8.0,16,33.0
+2024,Amravati,Chandurbazar,11.0,9,26.0
+2024,Amravati,Morshi,11.0,7,27.0
+2024,Amravati,Warud,17.0,12,34.0
+2024,Amravati,Tivas,13.0,9,20.0
+2024,Amravati,Amravati,10.0,27,112.0
+2024,Amravati,Bhatkuli,8.0,5,14.0
+2024,Amravati,Daryapur,16.0,10,24.0
+2024,Amravati,Nandgaon Kh,9.0,7,15.0
+2024,Amravati,Chandur Railway,6.0,6,14.0
+2024,Amravati,Dhamangaon Re,8.0,7,18.0
 2012,Bhandara,Tumsar,23.0,10,18.0
 2012,Bhandara,Mohadi,14.0,4,7.0
 2012,Bhandara,Bhandara,41.0,18,32.0
@@ -413,6 +518,27 @@ Year,District,Taluka,Towns and cities where banks have offices,Classified Banks,
 2021,Bhandara,Lakhani,6.0,4,10.0
 2021,Bhandara,Pavani,7.0,7,12.0
 2021,Bhandara,Lakhandur,5.0,5,9.0
+2022,Bhandara,Tumsar,9.0,13,21.0
+2022,Bhandara,Mohadi,9.0,7,12.0
+2022,Bhandara,Bhandara,14.0,16,33.0
+2022,Bhandara,Sakoli,6.0,8,13.0
+2022,Bhandara,Lakhani,6.0,4,10.0
+2022,Bhandara,Pavani,7.0,7,12.0
+2022,Bhandara,Lakhandur,5.0,5,9.0
+2023,Bhandara,Tumsar,9.0,13,20.0
+2023,Bhandara,Mohadi,9.0,7,12.0
+2023,Bhandara,Bhandara,14.0,16,35.0
+2023,Bhandara,Sakoli,6.0,8,14.0
+2023,Bhandara,Lakhani,6.0,4,10.0
+2023,Bhandara,Pavani,7.0,7,13.0
+2023,Bhandara,Lakhandur,5.0,5,10.0
+2024,Bhandara,Tumsar,8.0,13,21.0
+2024,Bhandara,Mohadi,8.0,7,12.0
+2024,Bhandara,Bhandara,11.0,20,39.0
+2024,Bhandara,Sakoli,6.0,10,15.0
+2024,Bhandara,Lakhani,5.0,5,10.0
+2024,Bhandara,Pavani,8.0,8,13.0
+2024,Bhandara,Lakhandur,5.0,6,10.0
 2013,Buldhana,Jalgaon Jamod,14.0,,7.0
 2013,Buldhana,Sangrampur,13.0,,6.0
 2013,Buldhana,Shegaon,16.0,,12.0
@@ -530,6 +656,45 @@ Year,District,Taluka,Towns and cities where banks have offices,Classified Banks,
 2021,Buldhana,Deulgaon Raja,11.0,6,11.0
 2021,Buldhana,Sindkhed Raja,13.0,4,13.0
 2021,Buldhana,Lonar,10.0,4,10.0
+2022,Buldhana,Jalgaon Jamod,13.0,5,13.0
+2022,Buldhana,Sangrampur,12.0,6,12.0
+2022,Buldhana,Shegaon,16.0,9,16.0
+2022,Buldhana,Nandura,15.0,7,15.0
+2022,Buldhana,Malkapur,15.0,10,15.0
+2022,Buldhana,Motala,15.0,5,15.0
+2022,Buldhana,Khamgaon,32.0,15,32.0
+2022,Buldhana,Mehkar,20.0,7,20.0
+2022,Buldhana,Chikhali,26.0,9,26.0
+2022,Buldhana,Buldana,32.0,15,32.0
+2022,Buldhana,Deulgaon Raja,11.0,6,11.0
+2022,Buldhana,Sindkhed Raja,13.0,4,13.0
+2022,Buldhana,Lonar,10.0,4,10.0
+2023,Buldhana,Jalgaon Jamod,13.0,6,13.0
+2023,Buldhana,Sangrampur,13.0,6,13.0
+2023,Buldhana,Shegaon,16.0,9,16.0
+2023,Buldhana,Nandura,15.0,8,15.0
+2023,Buldhana,Malkapur,15.0,10,15.0
+2023,Buldhana,Motala,16.0,6,16.0
+2023,Buldhana,Khamgaon,30.0,16,30.0
+2023,Buldhana,Mehkar,21.0,11,21.0
+2023,Buldhana,Chikhali,30.0,11,30.0
+2023,Buldhana,Buldana,40.0,23,40.0
+2023,Buldhana,Deulgaon Raja,12.0,7,12.0
+2023,Buldhana,Sindkhed Raja,14.0,5,14.0
+2023,Buldhana,Lonar,12.0,5,12.0
+2024,Buldhana,Jalgaon Jamod,6.0,6,13.0
+2024,Buldhana,Sangrampur,6.0,6,13.0
+2024,Buldhana,Shegaon,7.0,9,16.0
+2024,Buldhana,Nandura,7.0,8,15.0
+2024,Buldhana,Malkapur,3.0,10,15.0
+2024,Buldhana,Motala,13.0,6,16.0
+2024,Buldhana,Khamgaon,13.0,16,30.0
+2024,Buldhana,Mehkar,8.0,11,21.0
+2024,Buldhana,Chikhali,14.0,11,30.0
+2024,Buldhana,Buldana,11.0,23,40.0
+2024,Buldhana,Deulgaon Raja,3.0,7,12.0
+2024,Buldhana,Sindkhed Raja,6.0,5,14.0
+2024,Buldhana,Lonar,5.0,5,12.0
 2012,Chandrapur,Varora,27.0,8,27.0
 2012,Chandrapur,Chimur,16.0,5,16.0
 2012,Chandrapur,Nagbhid,15.0,5,15.0
@@ -680,6 +845,51 @@ Year,District,Taluka,Towns and cities where banks have offices,Classified Banks,
 2021,Chandrapur,Rajura,13.0,8,16.0
 2021,Chandrapur,Gondpipari,12.0,3,12.0
 2021,Chandrapur,Jivati,4.0,3,5.0
+2022,Chandrapur,Varora,28.0,15,31.0
+2022,Chandrapur,Chimur,16.0,6,18.0
+2022,Chandrapur,Nagbhid,16.0,7,20.0
+2022,Chandrapur,Bramhapuri,25.0,14,27.0
+2022,Chandrapur,Savali,10.0,4,13.0
+2022,Chandrapur,Sindevahi,12.0,6,15.0
+2022,Chandrapur,Bhadravati,28.0,10,27.0
+2022,Chandrapur,Chandrapur,72.0,21,70.0
+2022,Chandrapur,Mul,16.0,9,15.0
+2022,Chandrapur,Ponbhurna,3.0,4,4.0
+2022,Chandrapur,Ballarpur,16.0,12,17.0
+2022,Chandrapur,Korpana,15.0,5,14.0
+2022,Chandrapur,Rajura,13.0,8,16.0
+2022,Chandrapur,Gondpipari,12.0,3,12.0
+2022,Chandrapur,Jivati,4.0,3,5.0
+2023,Chandrapur,Varora,16.0,15,32.0
+2023,Chandrapur,Chimur,11.0,7,19.0
+2023,Chandrapur,Nagbhid,11.0,7,20.0
+2023,Chandrapur,Bramhapuri,11.0,14,28.0
+2023,Chandrapur,Savali,8.0,4,12.0
+2023,Chandrapur,Sindevahi,9.0,7,15.0
+2023,Chandrapur,Bhadravati,12.0,10,26.0
+2023,Chandrapur,Chandrapur,32.0,21,73.0
+2023,Chandrapur,Mul,8.0,9,16.0
+2023,Chandrapur,Ponbhurna,3.0,4,4.0
+2023,Chandrapur,Ballarpur,5.0,12,17.0
+2023,Chandrapur,Korpana,8.0,6,14.0
+2023,Chandrapur,Rajura,9.0,8,16.0
+2023,Chandrapur,Gondpipari,7.0,4,13.0
+2023,Chandrapur,Jivati,4.0,3,5.0
+2024,Chandrapur,Varora,14.0,14,32.0
+2024,Chandrapur,Chimur,8.0,6,19.0
+2024,Chandrapur,Nagbhid,11.0,7,20.0
+2024,Chandrapur,Bramhapuri,11.0,14,28.0
+2024,Chandrapur,Savali,8.0,4,12.0
+2024,Chandrapur,Sindevahi,9.0,6,15.0
+2024,Chandrapur,Bhadravati,11.0,10,26.0
+2024,Chandrapur,Chandrapur,32.0,21,73.0
+2024,Chandrapur,Mul,8.0,9,16.0
+2024,Chandrapur,Ponbhurna,3.0,4,4.0
+2024,Chandrapur,Ballarpur,5.0,12,17.0
+2024,Chandrapur,Korpana,8.0,6,14.0
+2024,Chandrapur,Rajura,9.0,8,16.0
+2024,Chandrapur,Gondpipari,6.0,3,13.0
+2024,Chandrapur,Jivati,4.0,3,5.0
 2012,Dhule,Shirpur,18.0,11,31.0
 2012,Dhule,Shindkheda,14.0,9,30.0
 2012,Dhule,Sakri,27.0,6,32.0
@@ -720,6 +930,18 @@ Year,District,Taluka,Towns and cities where banks have offices,Classified Banks,
 2021,Dhule,Shindkheda,14.0,8,19.0
 2021,Dhule,Sakri,18.0,7,18.0
 2021,Dhule,Dhule,17.0,19,59.0
+2022,Dhule,Shirpur,11.0,12,32.0
+2022,Dhule,Shindkheda,14.0,9,28.0
+2022,Dhule,Sakri,18.0,9,31.0
+2022,Dhule,Dhule,17.0,25,95.0
+2023,Dhule,Shirpur,10.0,10,23.0
+2023,Dhule,Shindkheda,9.0,8,18.0
+2023,Dhule,Sakri,15.0,7,18.0
+2023,Dhule,Dhule,19.0,19,61.0
+2024,Dhule,Shirpur,30.0,14,41.0
+2024,Dhule,Shindkheda,21.0,10,30.0
+2024,Dhule,Sakri,23.0,11,33.0
+2024,Dhule,Dhule,52.0,23,100.0
 2012,Gadchiroli,Desaiganj,4.0,6,9.0
 2012,Gadchiroli,Rmori,7.0,4,11.0
 2012,Gadchiroli,Kurkheda,5.0,5,10.0
@@ -840,6 +1062,42 @@ Year,District,Taluka,Towns and cities where banks have offices,Classified Banks,
 2021,Gadchiroli,Bhamragad,1.0,1,1.0
 2021,Gadchiroli,Aheri,5.0,4,9.0
 2021,Gadchiroli,Sironcha,5.0,2,3.0
+2022,Gadchiroli,Desaiganj,7.0,7,9.0
+2022,Gadchiroli,Rmori,6.0,5,6.0
+2022,Gadchiroli,Kurkheda,5.0,6,6.0
+2022,Gadchiroli,Korachi,3.0,3,2.0
+2022,Gadchiroli,Dhanora,6.0,4,5.0
+2022,Gadchiroli,Gadchiroli,9.0,14,17.0
+2022,Gadchiroli,Chomoshi,9.0,5,10.0
+2022,Gadchiroli,Mulchera,2.0,3,2.0
+2022,Gadchiroli,Etapalli,2.0,3,2.0
+2022,Gadchiroli,Bhamragad,1.0,2,1.0
+2022,Gadchiroli,Aheri,4.0,6,8.0
+2022,Gadchiroli,Sironcha,5.0,4,4.0
+2023,Gadchiroli,Desaiganj,7.0,7,9.0
+2023,Gadchiroli,Rmori,6.0,5,6.0
+2023,Gadchiroli,Kurkheda,5.0,6,6.0
+2023,Gadchiroli,Korachi,3.0,3,2.0
+2023,Gadchiroli,Dhanora,6.0,4,5.0
+2023,Gadchiroli,Gadchiroli,9.0,14,17.0
+2023,Gadchiroli,Chomoshi,9.0,5,10.0
+2023,Gadchiroli,Mulchera,2.0,3,2.0
+2023,Gadchiroli,Etapalli,2.0,3,2.0
+2023,Gadchiroli,Bhamragad,1.0,2,1.0
+2023,Gadchiroli,Aheri,4.0,6,8.0
+2023,Gadchiroli,Sironcha,5.0,4,4.0
+2024,Gadchiroli,Desaiganj,10.0,7,10.0
+2024,Gadchiroli,Rmori,5.0,5,5.0
+2024,Gadchiroli,Kurkheda,4.0,6,4.0
+2024,Gadchiroli,Korachi,1.0,3,1.0
+2024,Gadchiroli,Dhanora,3.0,4,3.0
+2024,Gadchiroli,Gadchiroli,16.0,14,16.0
+2024,Gadchiroli,Chomoshi,7.0,5,7.0
+2024,Gadchiroli,Mulchera,1.0,3,1.0
+2024,Gadchiroli,Etapalli,1.0,3,1.0
+2024,Gadchiroli,Bhamragad,1.0,2,1.0
+2024,Gadchiroli,Aheri,7.0,6,7.0
+2024,Gadchiroli,Sironcha,2.0,4,2.0
 2012,Gondia,Tiroda,7.0,9,14.0
 2012,Gondia,Goregaon,3.0,3,6.0
 2012,Gondia,Gondia,9.0,20,40.0
@@ -920,6 +1178,30 @@ Year,District,Taluka,Towns and cities where banks have offices,Classified Banks,
 2021,Gondia,Sadak Arjuni,7.0,4,9.0
 2021,Gondia,Arjuni Morgaon,6.0,6,9.0
 2021,Gondia,Devari,3.0,8,9.0
+2022,Gondia,Tiroda,10.0,11,14.0
+2022,Gondia,Goregaon,4.0,3,5.0
+2022,Gondia,Gondia,20.0,20,45.0
+2022,Gondia,Aamgaon,4.0,5,7.0
+2022,Gondia,Salekasa,3.0,2,4.0
+2022,Gondia,Sadak Arjuni,7.0,4,9.0
+2022,Gondia,Arjuni Morgaon,6.0,6,9.0
+2022,Gondia,Devari,3.0,8,9.0
+2023,Gondia,Tiroda,7.0,11,14.0
+2023,Gondia,Goregaon,3.0,2,4.0
+2023,Gondia,Gondia,18.0,18,43.0
+2023,Gondia,Aamgaon,4.0,5,7.0
+2023,Gondia,Salekasa,3.0,2,4.0
+2023,Gondia,Sadak Arjuni,7.0,4,9.0
+2023,Gondia,Arjuni Morgaon,6.0,6,9.0
+2023,Gondia,Devari,3.0,7,8.0
+2024,Gondia,Tiroda,7.0,11,14.0
+2024,Gondia,Goregaon,3.0,2,4.0
+2024,Gondia,Gondia,18.0,18,43.0
+2024,Gondia,Aamgaon,5.0,6,8.0
+2024,Gondia,Salekasa,3.0,2,4.0
+2024,Gondia,Sadak Arjuni,7.0,4,9.0
+2024,Gondia,Arjuni Morgaon,7.0,6,10.0
+2024,Gondia,Devari,3.0,7,8.0
 2012,Hingoli,Sengaon,9.0,3,14.0
 2012,Hingoli,Hingoli,9.0,14,27.0
 2012,Hingoli,Aundha Na,5.0,5,11.0
@@ -970,6 +1252,21 @@ Year,District,Taluka,Towns and cities where banks have offices,Classified Banks,
 2021,Hingoli,Aundha Na,6.0,4,8.0
 2021,Hingoli,Kalamanuri,6.0,3,11.0
 2021,Hingoli,Vasamat,7.0,7,16.0
+2022,Hingoli,Sengaon,5.0,3,7.0
+2022,Hingoli,Hingoli,7.0,15,25.0
+2022,Hingoli,Aundha Na,6.0,4,9.0
+2022,Hingoli,Kalamanuri,6.0,3,11.0
+2022,Hingoli,Vasamat,7.0,7,16.0
+2023,Hingoli,Sengaon,5.0,3,7.0
+2023,Hingoli,Hingoli,7.0,17,29.0
+2023,Hingoli,Aundha Na,6.0,6,10.0
+2023,Hingoli,Kalamanuri,6.0,4,12.0
+2023,Hingoli,Vasamat,7.0,14,22.0
+2024,Hingoli,Sengaon,5.0,3,16.0
+2024,Hingoli,Hingoli,7.0,17,40.0
+2024,Hingoli,Aundha Na,6.0,6,16.0
+2024,Hingoli,Kalamanuri,6.0,4,21.0
+2024,Hingoli,Vasamat,7.0,14,32.0
 2013,Jalna,Bhokardan,10.0,6,14.0
 2013,Jalna,Jaffrabad,4.0,5,8.0
 2013,Jalna,Jalna,7.0,23,38.0
@@ -1042,6 +1339,30 @@ Year,District,Taluka,Towns and cities where banks have offices,Classified Banks,
 2021,Jalna,Ghansawangi,6.0,7,17.0
 2021,Jalna,Partur,4.0,7,17.0
 2021,Jalna,Mantha,2.0,4,10.0
+2022,Jalna,Bhokardan,7.0,6,28.0
+2022,Jalna,Jaffrabad,4.0,5,15.0
+2022,Jalna,Jalna,7.0,17,48.0
+2022,Jalna,Badnapur,5.0,6,7.0
+2022,Jalna,Ambad,7.0,8,28.0
+2022,Jalna,Ghansawangi,6.0,6,17.0
+2022,Jalna,Partur,4.0,7,17.0
+2022,Jalna,Mantha,2.0,3,10.0
+2023,Jalna,Bhokardan,8.0,6,15.0
+2023,Jalna,Jaffrabad,4.0,5,8.0
+2023,Jalna,Jalna,7.0,19,40.0
+2023,Jalna,Badnapur,5.0,4,9.0
+2023,Jalna,Ambad,6.0,6,14.0
+2023,Jalna,Ghansawangi,7.0,6,10.0
+2023,Jalna,Partur,4.0,6,11.0
+2023,Jalna,Mantha,3.0,3,4.0
+2024,Jalna,Bhokardan,9.0,6,15.0
+2024,Jalna,Jaffrabad,4.0,5,8.0
+2024,Jalna,Jalna,7.0,27,48.0
+2024,Jalna,Badnapur,5.0,6,9.0
+2024,Jalna,Ambad,6.0,8,14.0
+2024,Jalna,Ghansawangi,6.0,6,11.0
+2024,Jalna,Partur,3.0,7,11.0
+2024,Jalna,Mantha,3.0,3,6.0
 2012,Latur,Latur,22.0,21,71.0
 2012,Latur,Renapur,8.0,6,15.0
 2012,Latur,Ahamadpur,10.0,5,19.0
@@ -1142,6 +1463,36 @@ Year,District,Taluka,Towns and cities where banks have offices,Classified Banks,
 2021,Latur,Nilanga,15.0,4,31.0
 2021,Latur,Devani,9.0,4,14.0
 2021,Latur,Udgir,13.0,13,34.0
+2022,Latur,Latur,23.0,25,107.0
+2022,Latur,Renapur,11.0,7,18.0
+2022,Latur,Ahamadpur,12.0,7,23.0
+2022,Latur,Jalkot,4.0,4,10.0
+2022,Latur,Chakur,13.0,5,19.0
+2022,Latur,Shirur-Anantpal,7.0,4,12.0
+2022,Latur,Aosa,17.0,8,29.0
+2022,Latur,Nilanga,15.0,7,29.0
+2022,Latur,Devani,9.0,4,13.0
+2022,Latur,Udgir,13.0,13,36.0
+2023,Latur,Latur,23.0,27,119.0
+2023,Latur,Renapur,11.0,9,18.0
+2023,Latur,Ahamadpur,12.0,14,31.0
+2023,Latur,Jalkot,4.0,6,7.0
+2023,Latur,Chakur,13.0,7,20.0
+2023,Latur,Shirur-Anantpal,7.0,7,12.0
+2023,Latur,Aosa,17.0,10,30.0
+2023,Latur,Nilanga,15.0,13,35.0
+2023,Latur,Devani,9.0,5,11.0
+2023,Latur,Udgir,13.0,17,41.0
+2024,Latur,Latur,23.0,27,119.0
+2024,Latur,Renapur,11.0,9,18.0
+2024,Latur,Ahamadpur,13.0,17,33.0
+2024,Latur,Jalkot,4.0,6,7.0
+2024,Latur,Chakur,13.0,7,20.0
+2024,Latur,Shirur-Anantpal,7.0,7,12.0
+2024,Latur,Aosa,17.0,10,30.0
+2024,Latur,Nilanga,15.0,13,35.0
+2024,Latur,Devani,9.0,5,11.0
+2024,Latur,Udgir,16.0,18,43.0
 2012,Nagpur,Narkhed,8.0,6,9.0
 2012,Nagpur,Katol,11.0,7,12.0
 2012,Nagpur,Kalameshwar,7.0,5,7.0
@@ -1282,6 +1633,48 @@ Year,District,Taluka,Towns and cities where banks have offices,Classified Banks,
 2021,Nagpur,Umred,12.0,15,24.0
 2021,Nagpur,Kuhi,9.0,6,11.0
 2021,Nagpur,Bhiwapur,6.0,5,7.0
+2022,Nagpur,Narkhed,10.0,7,13.0
+2022,Nagpur,Katol,10.0,12,22.0
+2022,Nagpur,Kalameshwar,10.0,12,17.0
+2022,Nagpur,Sawner,13.0,15,23.0
+2022,Nagpur,Parashivani,5.0,9,9.0
+2022,Nagpur,Ramtech,10.0,11,22.0
+2022,Nagpur,Mauda,10.0,10,15.0
+2022,Nagpur,Kamathi,16.0,15,32.0
+2022,Nagpur,Nagpur (Gra),28.0,20,50.0
+2022,Nagpur,Nagpur (Sh),1.0,23,376.0
+2022,Nagpur,Hingana,13.0,14,23.0
+2022,Nagpur,Umred,11.0,15,24.0
+2022,Nagpur,Kuhi,9.0,6,11.0
+2022,Nagpur,Bhiwapur,6.0,5,7.0
+2023,Nagpur,Narkhed,11.0,9,21.0
+2023,Nagpur,Katol,10.0,13,28.0
+2023,Nagpur,Kalameshwar,10.0,14,22.0
+2023,Nagpur,Sawner,13.0,18,35.0
+2023,Nagpur,Parashivani,5.0,11,12.0
+2023,Nagpur,Ramtech,10.0,13,25.0
+2023,Nagpur,Mauda,11.0,13,25.0
+2023,Nagpur,Kamathi,16.0,17,34.0
+2023,Nagpur,Nagpur (Gra),29.0,22,65.0
+2023,Nagpur,Nagpur (Sh),1.0,35,386.0
+2023,Nagpur,Hingana,12.0,16,30.0
+2023,Nagpur,Umred,10.0,17,29.0
+2023,Nagpur,Kuhi,9.0,7,14.0
+2023,Nagpur,Bhiwapur,5.0,6,9.0
+2024,Nagpur,Narkhed,11.0,9,21.0
+2024,Nagpur,Katol,10.0,13,28.0
+2024,Nagpur,Kalameshwar,10.0,14,22.0
+2024,Nagpur,Sawner,13.0,18,35.0
+2024,Nagpur,Parashivani,5.0,11,12.0
+2024,Nagpur,Ramtech,10.0,13,25.0
+2024,Nagpur,Mauda,11.0,13,25.0
+2024,Nagpur,Kamathi,16.0,17,34.0
+2024,Nagpur,Nagpur (Gra),29.0,22,65.0
+2024,Nagpur,Nagpur (Sh),1.0,35,386.0
+2024,Nagpur,Hingana,12.0,16,30.0
+2024,Nagpur,Umred,10.0,17,29.0
+2024,Nagpur,Kuhi,9.0,7,14.0
+2024,Nagpur,Bhiwapur,5.0,6,9.0
 2014,Nanded,Mahur,2.0,5,5.0
 2014,Nanded,Kinvat,8.0,16,16.0
 2014,Nanded,Himalay Nagar,3.0,5,5.0
@@ -1410,6 +1803,54 @@ Year,District,Taluka,Towns and cities where banks have offices,Classified Banks,
 2021,Nanded,Kandhar,4.0,4,18.0
 2021,Nanded,Mukhed,12.0,5,21.0
 2021,Nanded,Deglur,7.0,5,23.0
+2022,Nanded,Mahur,2.0,3,5.0
+2022,Nanded,Kinvat,9.0,5,16.0
+2022,Nanded,Himalay Nagar,3.0,3,5.0
+2022,Nanded,Hadgaon,7.0,5,13.0
+2022,Nanded,Andhrapur,5.0,5,10.0
+2022,Nanded,Nanded,7.0,30,82.0
+2022,Nanded,Mudkhed,7.0,4,13.0
+2022,Nanded,Bhokar,3.0,3,11.0
+2022,Nanded,Umari,3.0,3,8.0
+2022,Nanded,Dharmabad,9.0,6,13.0
+2022,Nanded,Biloli,9.0,5,14.0
+2022,Nanded,Naygaon,9.0,4,16.0
+2022,Nanded,Loha,9.0,6,18.0
+2022,Nanded,Kandhar,5.0,4,19.0
+2022,Nanded,Mukhed,12.0,5,21.0
+2022,Nanded,Deglur,7.0,5,23.0
+2023,Nanded,Mahur,2.0,3,5.0
+2023,Nanded,Kinvat,9.0,5,16.0
+2023,Nanded,Himalay Nagar,3.0,3,5.0
+2023,Nanded,Hadgaon,7.0,5,13.0
+2023,Nanded,Andhrapur,5.0,5,10.0
+2023,Nanded,Nanded,7.0,30,82.0
+2023,Nanded,Mudkhed,7.0,4,13.0
+2023,Nanded,Bhokar,3.0,3,11.0
+2023,Nanded,Umari,3.0,3,8.0
+2023,Nanded,Dharmabad,9.0,6,13.0
+2023,Nanded,Biloli,9.0,5,14.0
+2023,Nanded,Naygaon,9.0,4,16.0
+2023,Nanded,Loha,9.0,6,18.0
+2023,Nanded,Kandhar,5.0,4,19.0
+2023,Nanded,Mukhed,12.0,5,21.0
+2023,Nanded,Deglur,7.0,5,23.0
+2024,Nanded,Mahur,2.0,3,4.0
+2024,Nanded,Kinvat,7.0,6,17.0
+2024,Nanded,Himalay Nagar,3.0,3,5.0
+2024,Nanded,Hadgaon,7.0,4,13.0
+2024,Nanded,Andhrapur,5.0,4,10.0
+2024,Nanded,Nanded,9.0,20,80.0
+2024,Nanded,Mudkhed,4.0,4,11.0
+2024,Nanded,Bhokar,5.0,6,10.0
+2024,Nanded,Umari,3.0,6,8.0
+2024,Nanded,Dharmabad,3.0,7,9.0
+2024,Nanded,Biloli,7.0,5,15.0
+2024,Nanded,Naygaon,7.0,6,16.0
+2024,Nanded,Loha,10.0,7,18.0
+2024,Nanded,Kandhar,10.0,4,14.0
+2024,Nanded,Mukhed,9.0,6,20.0
+2024,Nanded,Deglur,7.0,8,16.0
 2006,Nandurbar,Akkalkuva,5.0,3,6.0
 2006,Nandurbar,Akrani,3.0,2,3.0
 2006,Nandurbar,Taloda,4.0,2,5.0
@@ -1500,6 +1941,24 @@ Year,District,Taluka,Towns and cities where banks have offices,Classified Banks,
 2021,Nandurbar,Shahada,14.0,12,31.0
 2021,Nandurbar,Nandurbar,13.0,14,36.0
 2021,Nandurbar,Navapur,8.0,7,15.0
+2022,Nandurbar,Akkalkuva,5.0,5,10.0
+2022,Nandurbar,Akrani,4.0,5,5.0
+2022,Nandurbar,Taloda,5.0,6,11.0
+2022,Nandurbar,Shahada,15.0,12,32.0
+2022,Nandurbar,Nandurbar,14.0,15,37.0
+2022,Nandurbar,Navapur,8.0,7,15.0
+2023,Nandurbar,Akkalkuva,5.0,5,10.0
+2023,Nandurbar,Akrani,4.0,5,5.0
+2023,Nandurbar,Taloda,5.0,6,11.0
+2023,Nandurbar,Shahada,15.0,12,32.0
+2023,Nandurbar,Nandurbar,14.0,15,37.0
+2023,Nandurbar,Navapur,8.0,7,15.0
+2024,Nandurbar,Akkalkuva,5.0,5,10.0
+2024,Nandurbar,Akrani,5.0,6,7.0
+2024,Nandurbar,Taloda,5.0,6,11.0
+2024,Nandurbar,Shahada,16.0,13,34.0
+2024,Nandurbar,Nandurbar,14.0,15,37.0
+2024,Nandurbar,Navapur,8.0,7,15.0
 2012,Nashik,Surgana,7.0,3,3.0
 2012,Nashik,Kalwan,22.0,3,10.0
 2012,Nashik,Devala,16.0,3,4.0
@@ -1650,6 +2109,51 @@ Year,District,Taluka,Towns and cities where banks have offices,Classified Banks,
 2021,Nashik,Sinner,18.0,15,45.0
 2021,Nashik,Nifad,37.0,22,124.0
 2021,Nashik,Yewala,17.0,8,13.0
+2022,Nashik,Surgana,7.0,4,8.0
+2022,Nashik,Kalwan,11.0,9,25.0
+2022,Nashik,Devala,9.0,9,25.0
+2022,Nashik,Baglan,23.0,14,54.0
+2022,Nashik,Malegaon,33.0,16,64.0
+2022,Nashik,Nandgaon,12.0,11,27.0
+2022,Nashik,Chandwad,5.0,5,22.0
+2022,Nashik,Dindori,21.0,15,46.0
+2022,Nashik,Peth,3.0,5,9.0
+2022,Nashik,Trimbak,6.0,9,24.0
+2022,Nashik,Nashik,96.0,36,295.0
+2022,Nashik,Igatpuri,10.0,15,30.0
+2022,Nashik,Sinner,18.0,15,45.0
+2022,Nashik,Nifad,37.0,22,124.0
+2022,Nashik,Yewala,17.0,8,13.0
+2023,Nashik,Surgana,5.0,5,9.0
+2023,Nashik,Kalwan,18.0,10,26.0
+2023,Nashik,Devala,17.0,9,23.0
+2023,Nashik,Baglan,39.0,15,51.0
+2023,Nashik,Malegaon,58.0,18,77.0
+2023,Nashik,Nandgaon,21.0,11,28.0
+2023,Nashik,Chandwad,23.0,9,28.0
+2023,Nashik,Dindori,29.0,15,42.0
+2023,Nashik,Peth,6.0,6,10.0
+2023,Nashik,Trimbak,7.0,7,13.0
+2023,Nashik,Nashik,92.0,39,338.0
+2023,Nashik,Igatpuri,21.0,14,28.0
+2023,Nashik,Sinner,31.0,18,45.0
+2023,Nashik,Nifad,60.0,26,118.0
+2023,Nashik,Yewala,14.0,11,26.0
+2024,Nashik,Surgana,5.0,5,9.0
+2024,Nashik,Kalwan,18.0,10,26.0
+2024,Nashik,Devala,17.0,9,23.0
+2024,Nashik,Baglan,39.0,14,48.0
+2024,Nashik,Malegaon,58.0,18,72.0
+2024,Nashik,Nandgaon,21.0,10,27.0
+2024,Nashik,Chandwad,23.0,9,26.0
+2024,Nashik,Dindori,29.0,15,42.0
+2024,Nashik,Peth,6.0,6,10.0
+2024,Nashik,Trimbak,7.0,7,13.0
+2024,Nashik,Nashik,92.0,38,340.0
+2024,Nashik,Igatpuri,21.0,14,28.0
+2024,Nashik,Sinner,31.0,18,45.0
+2024,Nashik,Nifad,60.0,25,106.0
+2024,Nashik,Yewala,14.0,10,26.0
 2012,Dharashiv,Paranda,4.0,2,14.0
 2012,Dharashiv,Bhum,5.0,3,16.0
 2012,Dharashiv,Washi,4.0,3,11.0
@@ -1730,6 +2234,30 @@ Year,District,Taluka,Towns and cities where banks have offices,Classified Banks,
 2021,Dharashiv,Tuljapur,8.0,8,17.0
 2021,Dharashiv,Lohara,5.0,3,7.0
 2021,Dharashiv,Umaraga,12.0,8,22.0
+2022,Dharashiv,Paranda,5.0,4,8.0
+2022,Dharashiv,Bhum,4.0,6,8.0
+2022,Dharashiv,Washi,4.0,3,5.0
+2022,Dharashiv,Kalamb,8.0,6,13.0
+2022,Dharashiv,Dharashiv,11.0,19,35.0
+2022,Dharashiv,Tuljapur,8.0,8,17.0
+2022,Dharashiv,Lohara,5.0,3,7.0
+2022,Dharashiv,Umaraga,12.0,8,22.0
+2023,Dharashiv,Paranda,5.0,4,9.0
+2023,Dharashiv,Bhum,4.0,6,10.0
+2023,Dharashiv,Washi,4.0,3,5.0
+2023,Dharashiv,Kalamb,8.0,6,14.0
+2023,Dharashiv,Dharashiv,11.0,19,45.0
+2023,Dharashiv,Tuljapur,8.0,8,17.0
+2023,Dharashiv,Lohara,5.0,3,8.0
+2023,Dharashiv,Umaraga,12.0,8,24.0
+2024,Dharashiv,Paranda,4.0,5,8.0
+2024,Dharashiv,Bhum,5.0,6,9.0
+2024,Dharashiv,Washi,4.0,3,4.0
+2024,Dharashiv,Kalamb,7.0,7,13.0
+2024,Dharashiv,Dharashiv,12.0,17,35.0
+2024,Dharashiv,Tuljapur,8.0,8,17.0
+2024,Dharashiv,Lohara,7.0,4,10.0
+2024,Dharashiv,Umaraga,10.0,7,19.0
 2014,Palghar,Talasari,63.0,22,63.0
 2014,Palghar,Dahanu,138.0,27,138.0
 2014,Palghar,Vikramgad,37.0,16,37.0
@@ -1794,6 +2322,30 @@ Year,District,Taluka,Towns and cities where banks have offices,Classified Banks,
 2021,Palghar,Wada,14.0,10,14.0
 2021,Palghar,Palghar,80.0,28,80.0
 2021,Palghar,Vasai,152.0,27,152.0
+2022,Palghar,Talasari,7.0,5,7.0
+2022,Palghar,Dahanu,33.0,16,33.0
+2022,Palghar,Vikramgad,5.0,4,5.0
+2022,Palghar,Javhar,6.0,6,6.0
+2022,Palghar,Mokhada,6.0,5,6.0
+2022,Palghar,Wada,13.0,9,13.0
+2022,Palghar,Palghar,80.0,27,80.0
+2022,Palghar,Vasai,156.0,31,156.0
+2023,Palghar,Talasari,7.0,5,7.0
+2023,Palghar,Dahanu,33.0,16,33.0
+2023,Palghar,Vikramgad,5.0,4,5.0
+2023,Palghar,Javhar,6.0,6,6.0
+2023,Palghar,Mokhada,6.0,5,6.0
+2023,Palghar,Wada,13.0,9,13.0
+2023,Palghar,Palghar,86.0,29,86.0
+2023,Palghar,Vasai,161.0,30,161.0
+2024,Palghar,Talasari,10.0,6,10.0
+2024,Palghar,Dahanu,42.0,17,42.0
+2024,Palghar,Vikramgad,7.0,5,7.0
+2024,Palghar,Javhar,9.0,6,9.0
+2024,Palghar,Mokhada,8.0,6,8.0
+2024,Palghar,Wada,19.0,11,19.0
+2024,Palghar,Palghar,103.0,31,103.0
+2024,Palghar,Vasai,177.0,30,177.0
 2013,Parbhani,Selu,4.0,6,8.0
 2013,Parbhani,Jintur,12.0,3,11.0
 2013,Parbhani,Parbhani,12.0,18,36.0
@@ -1875,6 +2427,33 @@ Year,District,Taluka,Towns and cities where banks have offices,Classified Banks,
 2021,Parbhani,Gangakhed,6.0,8,12.0
 2021,Parbhani,Palam,5.0,2,4.0
 2021,Parbhani,Purna,9.0,3,9.0
+2022,Parbhani,Selu,8.0,7,10.0
+2022,Parbhani,Jintur,11.0,2,10.0
+2022,Parbhani,Parbhani,16.0,16,42.0
+2022,Parbhani,Manvat,7.0,5,8.0
+2022,Parbhani,Pathari,5.0,3,4.0
+2022,Parbhani,Sonpeth,4.0,2,5.0
+2022,Parbhani,Gangakhed,6.0,8,12.0
+2022,Parbhani,Palam,5.0,2,4.0
+2022,Parbhani,Purna,9.0,3,9.0
+2023,Parbhani,Selu,7.0,7,10.0
+2023,Parbhani,Jintur,3.0,3,11.0
+2023,Parbhani,Parbhani,16.0,16,43.0
+2023,Parbhani,Manvat,5.0,5,8.0
+2023,Parbhani,Pathari,3.0,3,4.0
+2023,Parbhani,Sonpeth,2.0,2,5.0
+2023,Parbhani,Gangakhed,8.0,8,12.0
+2023,Parbhani,Palam,2.0,2,4.0
+2023,Parbhani,Purna,4.0,3,10.0
+2024,Parbhani,Selu,8.0,8,12.0
+2024,Parbhani,Jintur,12.0,4,27.0
+2024,Parbhani,Parbhani,15.0,23,63.0
+2024,Parbhani,Manvat,6.0,6,13.0
+2024,Parbhani,Pathari,5.0,4,10.0
+2024,Parbhani,Sonpeth,4.0,3,10.0
+2024,Parbhani,Gangakhed,6.0,9,20.0
+2024,Parbhani,Palam,5.0,3,8.0
+2024,Parbhani,Purna,11.0,4,18.0
 2012,Raigad,Uran,9.0,8,23.0
 2012,Raigad,Panwel,16.0,25,101.0
 2012,Raigad,Karjat,8.0,9,22.0
@@ -2025,6 +2604,36 @@ Year,District,Taluka,Towns and cities where banks have offices,Classified Banks,
 2021,Raigad,Mhasala,5.0,2,6.0
 2021,Raigad,Mahad,8.0,13,21.0
 2021,Raigad,Poladpur,7.0,6,9.0
+2023,Raigad,Uran,18.0,13,28.0
+2023,Raigad,Panwel,45.0,31,186.0
+2023,Raigad,Karjat,13.0,15,33.0
+2023,Raigad,Khalapur,15.0,14,23.0
+2023,Raigad,Pen,16.0,16,32.0
+2023,Raigad,Alibag,23.0,15,40.0
+2023,Raigad,Murud,8.0,3,8.0
+2023,Raigad,Roha,8.0,11,20.0
+2023,Raigad,Sudhagad,6.0,4,5.0
+2023,Raigad,Mangaon,21.0,10,31.0
+2023,Raigad,Tala,1.0,2,2.0
+2023,Raigad,Shreevardhan,6.0,5,12.0
+2023,Raigad,Mhasala,5.0,2,6.0
+2023,Raigad,Mahad,8.0,13,20.0
+2023,Raigad,Poladpur,7.0,6,9.0
+2024,Raigad,Uran,21.0,4,26.0
+2024,Raigad,Panwel,63.0,5,230.0
+2024,Raigad,Karjat,23.0,4,37.0
+2024,Raigad,Khalapur,17.0,2,32.0
+2024,Raigad,Pen,21.0,3,35.0
+2024,Raigad,Alibag,31.0,4,54.0
+2024,Raigad,Murud,10.0,2,10.0
+2024,Raigad,Roha,19.0,2,20.0
+2024,Raigad,Sudhagad,6.0,2,6.0
+2024,Raigad,Mangaon,22.0,3,31.0
+2024,Raigad,Tala,2.0,2,2.0
+2024,Raigad,Shreevardhan,10.0,2,13.0
+2024,Raigad,Mhasala,5.0,2,7.0
+2024,Raigad,Mahad,10.0,3,19.0
+2024,Raigad,Poladpur,8.0,2,9.0
 2006,Ratnagiri,Mandangad,9.0,1,4.0
 2006,Ratnagiri,Dapoli,13.0,6,12.0
 2006,Ratnagiri,Khed,16.0,4,11.0
@@ -2160,6 +2769,33 @@ Year,District,Taluka,Towns and cities where banks have offices,Classified Banks,
 2021,Ratnagiri,Sangameshwar,25.0,7,35.0
 2021,Ratnagiri,Lanja,18.0,7,23.0
 2021,Ratnagiri,Rajapur,30.0,9,38.0
+2022,Ratnagiri,Mandangad,16.0,5,18.0
+2022,Ratnagiri,Dapoli,32.0,12,38.0
+2022,Ratnagiri,Khed,36.0,15,42.0
+2022,Ratnagiri,Chiplun,54.0,20,67.0
+2022,Ratnagiri,Guhagar,18.0,8,25.0
+2022,Ratnagiri,Ratnagiri,78.0,26,97.0
+2022,Ratnagiri,Sangameshwar,25.0,7,35.0
+2022,Ratnagiri,Lanja,18.0,7,23.0
+2022,Ratnagiri,Rajapur,30.0,9,38.0
+2023,Ratnagiri,Mandangad,8.0,6,17.0
+2023,Ratnagiri,Dapoli,13.0,12,32.0
+2023,Ratnagiri,Khed,15.0,15,36.0
+2023,Ratnagiri,Chiplun,27.0,22,65.0
+2023,Ratnagiri,Guhagar,10.0,9,20.0
+2023,Ratnagiri,Ratnagiri,28.0,28,91.0
+2023,Ratnagiri,Sangameshwar,11.0,8,26.0
+2023,Ratnagiri,Lanja,8.0,7,18.0
+2023,Ratnagiri,Rajapur,15.0,10,31.0
+2024,Ratnagiri,Mandangad,8.0,6,17.0
+2024,Ratnagiri,Dapoli,13.0,12,32.0
+2024,Ratnagiri,Khed,15.0,15,36.0
+2024,Ratnagiri,Chiplun,27.0,22,65.0
+2024,Ratnagiri,Guhagar,10.0,9,20.0
+2024,Ratnagiri,Ratnagiri,28.0,28,91.0
+2024,Ratnagiri,Sangameshwar,11.0,8,26.0
+2024,Ratnagiri,Lanja,8.0,7,18.0
+2024,Ratnagiri,Rajapur,15.0,10,31.0
 2012,Sindhudurg,Devgad,10.0,5,12.0
 2012,Sindhudurg,Vaibhavwadi,3.0,3,4.0
 2012,Sindhudurg,Kankavali,7.0,9,19.0
@@ -2240,6 +2876,30 @@ Year,District,Taluka,Towns and cities where banks have offices,Classified Banks,
 2021,Sindhudurg,Kudal,53.0,15,53.0
 2021,Sindhudurg,Savantwadi,40.0,13,40.0
 2021,Sindhudurg,Dodamarg,11.0,4,11.0
+2022,Sindhudurg,Devgad,36.0,8,36.0
+2022,Sindhudurg,Vaibhavwadi,14.0,4,14.0
+2022,Sindhudurg,Kankawali,40.0,13,40.0
+2022,Sindhudurg,Malwan,36.0,11,36.0
+2022,Sindhudurg,Vengurla,24.0,7,24.0
+2022,Sindhudurg,Kudal,53.0,15,53.0
+2022,Sindhudurg,Savantwadi,40.0,13,40.0
+2022,Sindhudurg,Dodamarg,11.0,4,11.0
+2023,Sindhudurg,Devgad,35.0,8,35.0
+2023,Sindhudurg,Vaibhavwadi,14.0,4,14.0
+2023,Sindhudurg,Kankawali,40.0,13,40.0
+2023,Sindhudurg,Malwan,36.0,11,36.0
+2023,Sindhudurg,Vengurla,24.0,7,24.0
+2023,Sindhudurg,Kudal,54.0,15,54.0
+2023,Sindhudurg,Savantwadi,40.0,13,40.0
+2023,Sindhudurg,Dodamarg,11.0,4,11.0
+2024,Sindhudurg,Devgad,35.0,8,35.0
+2024,Sindhudurg,Vaibhavwadi,14.0,4,14.0
+2024,Sindhudurg,Kankawali,40.0,13,40.0
+2024,Sindhudurg,Malwan,36.0,11,36.0
+2024,Sindhudurg,Vengurla,24.0,7,24.0
+2024,Sindhudurg,Kudal,54.0,15,54.0
+2024,Sindhudurg,Savantwadi,40.0,13,40.0
+2024,Sindhudurg,Dodamarg,11.0,4,11.0
 2012,Thane,Thane,3.0,34,493.0
 2012,Thane,Bhivandi,18.0,18,40.0
 2012,Thane,Shahapur,12.0,9,25.0
@@ -2310,6 +2970,27 @@ Year,District,Taluka,Towns and cities where banks have offices,Classified Banks,
 2021,Thane,Ulhasnagar,3.0,24,47.0
 2021,Thane,Ambarnath,65.0,23,51.0
 2021,Thane,Murbad,205.0,10,20.0
+2022,Thane,Thane,23.0,40,641.0
+2022,Thane,Bhivandi,31.0,21,76.0
+2022,Thane,Shahapur,31.0,17,42.0
+2022,Thane,Kalyan,24.0,35,176.0
+2022,Thane,Ulhasnagar,5.0,24,52.0
+2022,Thane,Ambarnath,12.0,27,63.0
+2022,Thane,Murbad,15.0,8,23.0
+2023,Thane,Thane,23.0,37,631.0
+2023,Thane,Bhivandi,31.0,23,23.0
+2023,Thane,Shahapur,31.0,15,29.0
+2023,Thane,Kalyan,24.0,35,177.0
+2023,Thane,Ulhasnagar,5.0,24,49.0
+2023,Thane,Ambarnath,12.0,26,150.0
+2023,Thane,Murbad,15.0,7,15.0
+2024,Thane,Thane,23.0,37,654.0
+2024,Thane,Bhivandi,31.0,23,70.0
+2024,Thane,Shahapur,31.0,15,29.0
+2024,Thane,Kalyan,24.0,35,183.0
+2024,Thane,Ulhasnagar,5.0,24,47.0
+2024,Thane,Ambarnath,12.0,26,154.0
+2024,Thane,Murbad,15.0,7,15.0
 2012,Wardha,Ashti,6.0,4,6.0
 2012,Wardha,Karanja,8.0,5,8.0
 2012,Wardha,Aarvi,14.0,8,15.0
@@ -2390,6 +3071,30 @@ Year,District,Taluka,Towns and cities where banks have offices,Classified Banks,
 2021,Wardha,Devali,15.0,9,17.0
 2021,Wardha,Hinganghat,16.0,12,19.0
 2021,Wardha,Samudrapur,10.0,10,11.0
+2022,Wardha,Ashti,7.0,3,7.0
+2022,Wardha,Karanja,9.0,4,9.0
+2022,Wardha,Aarvi,14.0,8,18.0
+2022,Wardha,Selu,11.0,8,13.0
+2022,Wardha,Wardha,42.0,22,46.0
+2022,Wardha,Devali,15.0,9,17.0
+2022,Wardha,Hinganghat,16.0,12,19.0
+2022,Wardha,Samudrapur,10.0,10,11.0
+2023,Wardha,Ashti,5.0,3,7.0
+2023,Wardha,Karanja,6.0,6,10.0
+2023,Wardha,Aarvi,8.0,13,25.0
+2023,Wardha,Selu,10.0,7,12.0
+2023,Wardha,Wardha,17.0,26,56.0
+2023,Wardha,Devali,8.0,13,22.0
+2023,Wardha,Hinganghat,8.0,20,28.0
+2023,Wardha,Samudrapur,8.0,5,11.0
+2024,Wardha,Ashti,5.0,3,7.0
+2024,Wardha,Karanja,6.0,6,10.0
+2024,Wardha,Aarvi,8.0,12,19.0
+2024,Wardha,Selu,10.0,8,15.0
+2024,Wardha,Wardha,17.0,26,56.0
+2024,Wardha,Devali,8.0,13,22.0
+2024,Wardha,Hinganghat,8.0,19,26.0
+2024,Wardha,Samudrapur,8.0,3,9.0
 2009,Washim,Malegaon,5.0,3,5.0
 2009,Washim,Mangrulpir,5.0,3,5.0
 2009,Washim,Karanja,7.0,5,7.0
@@ -2468,6 +3173,24 @@ Year,District,Taluka,Towns and cities where banks have offices,Classified Banks,
 2021,Washim,Manora,11.0,3,6.0
 2021,Washim,Washim,29.0,17,24.0
 2021,Washim,Resod,18.0,5,11.0
+2022,Washim,Malegaon,10.0,10,10.0
+2022,Washim,Mangrulpir,9.0,9,9.0
+2022,Washim,Karanja,14.0,14,14.0
+2022,Washim,Manora,8.0,8,8.0
+2022,Washim,Washim,23.0,23,23.0
+2022,Washim,Resod,12.0,12,12.0
+2023,Washim,Malegaon,10.0,6,10.0
+2023,Washim,Mangrulpir,9.0,7,9.0
+2023,Washim,Karanja,9.0,9,14.0
+2023,Washim,Manora,8.0,5,8.0
+2023,Washim,Washim,7.0,17,23.0
+2023,Washim,Resod,9.0,7,12.0
+2024,Washim,Malegaon,10.0,6,10.0
+2024,Washim,Mangrulpir,9.0,7,9.0
+2024,Washim,Karanja,9.0,9,14.0
+2024,Washim,Manora,8.0,5,8.0
+2024,Washim,Washim,7.0,17,23.0
+2024,Washim,Resod,9.0,7,12.0
 2012,Yavatmal,Ner,5.0,5,10.0
 2012,Yavatmal,Babhulgaon,2.0,2,9.0
 2012,Yavatmal,Kalamb,7.0,7,10.0
@@ -2628,6 +3351,54 @@ Year,District,Taluka,Towns and cities where banks have offices,Classified Banks,
 2021,Yavatmal,Maregaon,4.0,4,7.0
 2021,Yavatmal,Zari Jamani,3.0,4,10.0
 2021,Yavatmal,Vani,13.0,11,37.0
+2022,Yavatmal,Ner,8.0,7,13.0
+2022,Yavatmal,Babhulgaon,6.0,6,10.0
+2022,Yavatmal,Kalamb,5.0,6,11.0
+2022,Yavatmal,Yavatmal,5.0,28,71.0
+2022,Yavatmal,Darvha,8.0,8,20.0
+2022,Yavatmal,Digras,4.0,8,13.0
+2022,Yavatmal,Pusad,10.0,16,27.0
+2022,Yavatmal,Umarkhed,10.0,7,16.0
+2022,Yavatmal,Mahagaon,8.0,5,13.0
+2022,Yavatmal,Aarni,7.0,9,20.0
+2022,Yavatmal,Ghantaji,6.0,5,13.0
+2022,Yavatmal,Kelapur,8.0,7,18.0
+2022,Yavatmal,Ralegaon,7.0,6,13.0
+2022,Yavatmal,Maregaon,4.0,4,7.0
+2022,Yavatmal,Zari Jamani,3.0,5,10.0
+2022,Yavatmal,Vani,13.0,18,36.0
+2023,Yavatmal,Ner,5.0,7,12.0
+2023,Yavatmal,Babhulgaon,6.0,4,10.0
+2023,Yavatmal,Kalamb,4.0,5,11.0
+2023,Yavatmal,Yavatmal,10.0,28,65.0
+2023,Yavatmal,Darvha,8.0,8,20.0
+2023,Yavatmal,Digras,5.0,9,13.0
+2023,Yavatmal,Pusad,9.0,18,29.0
+2023,Yavatmal,Umarkhed,9.0,8,17.0
+2023,Yavatmal,Mahagaon,9.0,5,13.0
+2023,Yavatmal,Aarni,7.0,9,20.0
+2023,Yavatmal,Ghantaji,7.0,6,14.0
+2023,Yavatmal,Kelapur,8.0,7,19.0
+2023,Yavatmal,Ralegaon,4.0,6,13.0
+2023,Yavatmal,Maregaon,4.0,4,7.0
+2023,Yavatmal,Zari Jamani,5.0,5,10.0
+2023,Yavatmal,Vani,17.0,19,37.0
+2024,Yavatmal,Ner,5.0,7,15.0
+2024,Yavatmal,Babhulgaon,6.0,4,10.0
+2024,Yavatmal,Kalamb,4.0,5,11.0
+2024,Yavatmal,Yavatmal,10.0,28,66.0
+2024,Yavatmal,Darvha,8.0,9,21.0
+2024,Yavatmal,Digras,5.0,9,14.0
+2024,Yavatmal,Pusad,9.0,19,30.0
+2024,Yavatmal,Umarkhed,9.0,9,18.0
+2024,Yavatmal,Mahagaon,9.0,5,14.0
+2024,Yavatmal,Aarni,7.0,9,21.0
+2024,Yavatmal,Ghantaji,7.0,6,14.0
+2024,Yavatmal,Kelapur,8.0,7,19.0
+2024,Yavatmal,Ralegaon,4.0,6,13.0
+2024,Yavatmal,Maregaon,4.0,4,7.0
+2024,Yavatmal,Zari Jamani,5.0,5,10.0
+2024,Yavatmal,Vani,17.0,19,37.0
 2012,Chh. Sambhaji Nagar,Kannad,18.0,8,33.0
 2012,Chh. Sambhaji Nagar,Soyegaon,8.0,3,14.0
 2012,Chh. Sambhaji Nagar,Sillod,23.0,10,42.0
@@ -2718,6 +3489,33 @@ Year,District,Taluka,Towns and cities where banks have offices,Classified Banks,
 2021,Chh. Sambhaji Nagar,Vaijapur,8.0,7,42.0
 2021,Chh. Sambhaji Nagar,Gangapur,9.0,10,41.0
 2021,Chh. Sambhaji Nagar,Paithan,12.0,10,48.0
+2022,Chh. Sambhaji Nagar,Kannad,6.0,6,39.0
+2022,Chh. Sambhaji Nagar,Soyegaon,6.0,3,13.0
+2022,Chh. Sambhaji Nagar,Sillod,13.0,10,42.0
+2022,Chh. Sambhaji Nagar,Phulambri,5.0,5,19.0
+2022,Chh. Sambhaji Nagar,Chhatrapati Sambhaji Nagar,14.0,34,242.0
+2022,Chh. Sambhaji Nagar,Khultabad,5.0,4,14.0
+2022,Chh. Sambhaji Nagar,Vaijapur,8.0,7,37.0
+2022,Chh. Sambhaji Nagar,Gangapur,9.0,10,42.0
+2022,Chh. Sambhaji Nagar,Paithan,12.0,10,46.0
+2023,Chh. Sambhaji Nagar,Kannad,6.0,10,19.0
+2023,Chh. Sambhaji Nagar,Soyegaon,6.0,3,6.0
+2023,Chh. Sambhaji Nagar,Sillod,13.0,16,28.0
+2023,Chh. Sambhaji Nagar,Phulambri,5.0,7,8.0
+2023,Chh. Sambhaji Nagar,Chhatrapati Sambhaji Nagar,14.0,38,219.0
+2023,Chh. Sambhaji Nagar,Khultabad,5.0,6,8.0
+2023,Chh. Sambhaji Nagar,Vaijapur,8.0,11,22.0
+2023,Chh. Sambhaji Nagar,Gangapur,9.0,14,27.0
+2023,Chh. Sambhaji Nagar,Paithan,12.0,13,31.0
+2024,Chh. Sambhaji Nagar,Kannad,6.0,10,19.0
+2024,Chh. Sambhaji Nagar,Soyegaon,6.0,3,6.0
+2024,Chh. Sambhaji Nagar,Sillod,13.0,16,28.0
+2024,Chh. Sambhaji Nagar,Phulambri,5.0,7,8.0
+2024,Chh. Sambhaji Nagar,Chhatrapati Sambhaji Nagar,14.0,38,219.0
+2024,Chh. Sambhaji Nagar,Khultabad,5.0,6,8.0
+2024,Chh. Sambhaji Nagar,Vaijapur,8.0,11,22.0
+2024,Chh. Sambhaji Nagar,Gangapur,9.0,14,27.0
+2024,Chh. Sambhaji Nagar,Paithan,12.0,13,31.0
 2011,Sangli,Shirala,7.0,4,8.0
 2011,Sangli,Walwa,17.0,11,28.0
 2011,Sangli,Palus,11.0,7,15.0
@@ -2828,6 +3626,36 @@ Year,District,Taluka,Towns and cities where banks have offices,Classified Banks,
 2021,Sangli,Miraj,57.0,35,170.0
 2021,Sangli,Kavathe Mahakal,29.0,10,36.0
 2021,Sangli,Jat,35.0,7,43.0
+2022,Sangli,Shirala,27.0,6,11.0
+2022,Sangli,Walwa,49.0,14,40.0
+2022,Sangli,Palus,25.0,9,21.0
+2022,Sangli,Kadegaon,20.0,7,11.0
+2022,Sangli,Khanapur,16.0,10,14.0
+2022,Sangli,Atpadi,20.0,5,14.0
+2022,Sangli,Tasgaon,35.0,14,31.0
+2022,Sangli,Miraj,57.0,23,134.0
+2022,Sangli,Kavathe Mahakal,29.0,6,18.0
+2022,Sangli,Jat,35.0,6,18.0
+2023,Sangli,Shirala,7.0,6,10.0
+2023,Sangli,Walwa,26.0,14,40.0
+2023,Sangli,Palus,13.0,11,21.0
+2023,Sangli,Kadegaon,5.0,7,10.0
+2023,Sangli,Khanapur,5.0,10,15.0
+2023,Sangli,Atpadi,8.0,5,11.0
+2023,Sangli,Tasgaon,15.0,16,33.0
+2023,Sangli,Miraj,30.0,30,120.0
+2023,Sangli,Kavathe Mahakal,8.0,6,12.0
+2023,Sangli,Jat,13.0,6,19.0
+2024,Sangli,Shirala,7.0,6,12.0
+2024,Sangli,Walwa,26.0,14,40.0
+2024,Sangli,Palus,13.0,11,22.0
+2024,Sangli,Kadegaon,5.0,7,10.0
+2024,Sangli,Khanapur,5.0,10,15.0
+2024,Sangli,Atpadi,8.0,5,12.0
+2024,Sangli,Tasgaon,15.0,16,33.0
+2024,Sangli,Miraj,30.0,30,140.0
+2024,Sangli,Kavathe Mahakal,8.0,6,19.0
+2024,Sangli,Jat,13.0,6,20.0
 2014,Satara,Mahableshwar,4.0,4,8.0
 2014,Satara,Wai,6.0,9,14.0
 2014,Satara,Khandala,4.0,7,15.0
@@ -2916,6 +3744,39 @@ Year,District,Taluka,Towns and cities where banks have offices,Classified Banks,
 2021,Satara,Javli,4.0,8,19.0
 2021,Satara,Patan,3.0,5,38.0
 2021,Satara,Karad,22.0,24,122.0
+2022,Satara,Mahableshwar,5.0,6,11.0
+2022,Satara,Wai,7.0,11,19.0
+2022,Satara,Khandala,5.0,14,34.0
+2022,Satara,Phaltan,13.0,13,31.0
+2022,Satara,Man,6.0,7,17.0
+2022,Satara,Khatav,7.0,9,25.0
+2022,Satara,Koregaon,7.0,8,23.0
+2022,Satara,Satara,27.0,27,77.0
+2022,Satara,Javli,4.0,8,7.0
+2022,Satara,Patan,3.0,5,13.0
+2022,Satara,Karad,22.0,24,72.0
+2023,Satara,Mahableshwar,5.0,6,11.0
+2023,Satara,Wai,7.0,11,18.0
+2023,Satara,Khandala,5.0,14,28.0
+2023,Satara,Phaltan,13.0,13,35.0
+2023,Satara,Man,6.0,7,21.0
+2023,Satara,Khatav,7.0,9,26.0
+2023,Satara,Koregaon,7.0,8,24.0
+2023,Satara,Satara,27.0,27,81.0
+2023,Satara,Javli,4.0,8,7.0
+2023,Satara,Patan,3.0,5,14.0
+2023,Satara,Karad,22.0,24,69.0
+2024,Satara,Mahableshwar,6.0,5,12.0
+2024,Satara,Wai,9.0,10,18.0
+2024,Satara,Khandala,8.0,14,31.0
+2024,Satara,Phaltan,13.0,18,36.0
+2024,Satara,Man,12.0,8,21.0
+2024,Satara,Khatav,14.0,9,26.0
+2024,Satara,Koregaon,13.0,9,23.0
+2024,Satara,Satara,26.0,29,84.0
+2024,Satara,Javli,5.0,6,10.0
+2024,Satara,Patan,10.0,5,14.0
+2024,Satara,Karad,30.0,25,67.0
 2009,Jalgaon,Chopda,8.0,6,10.0
 2009,Jalgaon,Yawal,8.0,6,14.0
 2009,Jalgaon,Raver,9.0,5,12.0
@@ -3111,6 +3972,51 @@ Year,District,Taluka,Towns and cities where banks have offices,Classified Banks,
 2021,Jalgaon,Chalisgaon,35.0,3,45.0
 2021,Jalgaon,Pachora,30.0,4,43.0
 2021,Jalgaon,Jamner,32.0,4,37.0
+2022,Jalgaon,Chopda,25.0,3,31.0
+2022,Jalgaon,Yawal,28.0,4,44.0
+2022,Jalgaon,Raver,38.0,4,47.0
+2022,Jalgaon,Muktainagar (Edlabad),16.0,4,23.0
+2022,Jalgaon,Bodvad,30.0,3,33.0
+2022,Jalgaon,Bhusawal,25.0,4,43.0
+2022,Jalgaon,Jalgaon,35.0,4,97.0
+2022,Jalgaon,Erandol,14.0,4,18.0
+2022,Jalgaon,Dharangaon,15.0,3,17.0
+2022,Jalgaon,Amalner,20.0,3,31.0
+2022,Jalgaon,Parola,16.0,3,21.0
+2022,Jalgaon,Bhadgaon,18.0,2,22.0
+2022,Jalgaon,Chalisgaon,35.0,3,45.0
+2022,Jalgaon,Pachora,30.0,4,43.0
+2022,Jalgaon,Jamner,32.0,4,37.0
+2023,Jalgaon,Chopda,25.0,3,31.0
+2023,Jalgaon,Yawal,28.0,4,44.0
+2023,Jalgaon,Raver,38.0,4,47.0
+2023,Jalgaon,Muktainagar (Edlabad),16.0,4,23.0
+2023,Jalgaon,Bodvad,30.0,3,33.0
+2023,Jalgaon,Bhusawal,25.0,4,43.0
+2023,Jalgaon,Jalgaon,35.0,4,97.0
+2023,Jalgaon,Erandol,14.0,4,18.0
+2023,Jalgaon,Dharangaon,15.0,3,17.0
+2023,Jalgaon,Amalner,20.0,3,31.0
+2023,Jalgaon,Parola,16.0,3,21.0
+2023,Jalgaon,Bhadgaon,18.0,2,22.0
+2023,Jalgaon,Chalisgaon,35.0,3,45.0
+2023,Jalgaon,Pachora,30.0,4,43.0
+2023,Jalgaon,Jamner,32.0,4,37.0
+2024,Jalgaon,Chopda,25.0,3,25.0
+2024,Jalgaon,Yawal,28.0,4,22.0
+2024,Jalgaon,Raver,38.0,4,25.0
+2024,Jalgaon,Muktainagar (Edlabad),16.0,4,12.0
+2024,Jalgaon,Bodvad,30.0,3,10.0
+2024,Jalgaon,Bhusawal,25.0,4,39.0
+2024,Jalgaon,Jalgaon,35.0,4,99.0
+2024,Jalgaon,Erandol,14.0,4,10.0
+2024,Jalgaon,Dharangaon,15.0,3,13.0
+2024,Jalgaon,Amalner,20.0,3,24.0
+2024,Jalgaon,Parola,16.0,3,10.0
+2024,Jalgaon,Bhadgaon,18.0,2,13.0
+2024,Jalgaon,Chalisgaon,35.0,3,39.0
+2024,Jalgaon,Pachora,30.0,4,32.0
+2024,Jalgaon,Jamner,32.0,4,32.0
 2014,Beed,Ashti,11.0,9,28.0
 2014,Beed,Patoda,4.0,6,11.0
 2014,Beed,Shirur Kasar,2.0,6,10.0
@@ -3199,6 +4105,39 @@ Year,District,Taluka,Towns and cities where banks have offices,Classified Banks,
 2021,Beed,Dharur,3.0,3,4.0
 2021,Beed,Parli,9.0,2,4.0
 2021,Beed,Ambajogai,13.0,4,9.0
+2022,Beed,Ashti,10.0,2,8.0
+2022,Beed,Patoda,6.0,1,3.0
+2022,Beed,Shirur Kasar,4.0,1,1.0
+2022,Beed,Gevrai,18.0,4,10.0
+2022,Beed,Majalgaon,11.0,1,4.0
+2022,Beed,Wadwani,4.0,1,2.0
+2022,Beed,Beed,27.0,9,28.0
+2022,Beed,Cage,12.0,2,4.0
+2022,Beed,Dharur,3.0,3,4.0
+2022,Beed,Parli,9.0,2,4.0
+2022,Beed,Ambajogai,13.0,4,9.0
+2023,Beed,Ashti,7.0,2,8.0
+2023,Beed,Patoda,2.0,1,3.0
+2023,Beed,Shirur Kasar,1.0,1,1.0
+2023,Beed,Gevrai,8.0,4,10.0
+2023,Beed,Majalgaon,3.0,1,4.0
+2023,Beed,Wadwani,3.0,1,3.0
+2023,Beed,Beed,7.0,9,23.0
+2023,Beed,Cage,3.0,2,5.0
+2023,Beed,Dharur,2.0,2,4.0
+2023,Beed,Parli,2.0,2,5.0
+2023,Beed,Ambajogai,4.0,4,9.0
+2024,Beed,Ashti,7.0,2,8.0
+2024,Beed,Patoda,2.0,1,3.0
+2024,Beed,Shirur Kasar,1.0,1,1.0
+2024,Beed,Gevrai,8.0,4,10.0
+2024,Beed,Majalgaon,3.0,3,6.0
+2024,Beed,Wadwani,3.0,1,3.0
+2024,Beed,Beed,8.0,10,26.0
+2024,Beed,Cage,3.0,2,5.0
+2024,Beed,Dharur,2.0,3,4.0
+2024,Beed,Parli,2.0,2,5.0
+2024,Beed,Ambajogai,4.0,5,10.0
 2013,Mumbai,Mumbai City,1.0,39,822.0
 2014,Mumbai,Mumbai City,1.0,36,844.0
 2015,Mumbai,Mumbai City,1.0,37,964.0
@@ -3208,6 +4147,9 @@ Year,District,Taluka,Towns and cities where banks have offices,Classified Banks,
 2019,Mumbai,Mumbai City,1.0,31,1030.0
 2020,Mumbai,Mumbai City,1.0,32,1091.0
 2021,Mumbai,Mumbai City,1.0,32,947.0
+2022,Mumbai,Mumbai City,1.0,36,958.0
+2023,Mumbai,Mumbai City,1.0,43,974.0
+2024,Mumbai,Mumbai City,1.0,43,977.0
 2011,Pune,Junnar,20.0,11,23.0
 2011,Pune,Aambegaon,18.0,8,15.0
 2011,Pune,Shirur,25.0,12,24.0
@@ -3362,6 +4304,48 @@ Year,District,Taluka,Towns and cities where banks have offices,Classified Banks,
 2021,Pune,Bhor,13.0,9,29.0
 2021,Pune,Baramati,34.0,22,86.0
 2021,Pune,Indapur,39.0,17,69.0
+2022,Pune,Junnar,23.0,16,68.0
+2022,Pune,Aambegaon,16.0,10,41.0
+2022,Pune,Shirur,35.0,18,83.0
+2022,Pune,Khed,41.0,25,86.0
+2022,Pune,Maval,27.0,19,79.0
+2022,Pune,Mulashi,45.0,19,92.0
+2022,Pune,Haveli,60.0,30,312.0
+2022,Pune,Pune City,1.0,30,992.0
+2022,Pune,Daund,27.0,15,65.0
+2022,Pune,Purandar,23.0,13,36.0
+2022,Pune,Welhe,6.0,7,15.0
+2022,Pune,Bhor,13.0,12,30.0
+2022,Pune,Baramati,36.0,23,84.0
+2022,Pune,Indapur,40.0,18,68.0
+2023,Pune,Junnar,23.0,16,68.0
+2023,Pune,Aambegaon,16.0,10,41.0
+2023,Pune,Shirur,35.0,18,83.0
+2023,Pune,Khed,41.0,25,86.0
+2023,Pune,Maval,27.0,19,79.0
+2023,Pune,Mulashi,45.0,19,92.0
+2023,Pune,Haveli,60.0,30,312.0
+2023,Pune,Pune City,1.0,30,992.0
+2023,Pune,Daund,27.0,15,65.0
+2023,Pune,Purandar,23.0,13,36.0
+2023,Pune,Welhe,6.0,7,15.0
+2023,Pune,Bhor,13.0,12,30.0
+2023,Pune,Baramati,36.0,23,84.0
+2023,Pune,Indapur,40.0,18,68.0
+2024,Pune,Junnar,23.0,20,68.0
+2024,Pune,Aambegaon,16.0,14,46.0
+2024,Pune,Shirur,35.0,22,85.0
+2024,Pune,Khed,41.0,27,89.0
+2024,Pune,Maval,27.0,21,82.0
+2024,Pune,Mulashi,45.0,23,63.0
+2024,Pune,Haveli,60.0,33,325.0
+2024,Pune,Pune City,1.0,37,1077.0
+2024,Pune,Daund,27.0,15,66.0
+2024,Pune,Purandar,23.0,13,37.0
+2024,Pune,Welhe,6.0,7,14.0
+2024,Pune,Bhor,13.0,12,31.0
+2024,Pune,Baramati,36.0,23,87.0
+2024,Pune,Indapur,40.0,18,70.0
 2012,Kolhapur,Shahuwadi,15.0,7,23.0
 2012,Kolhapur,Panhala,21.0,9,35.0
 2012,Kolhapur,Hatkanangale,32.0,20,70.0
@@ -3482,6 +4466,42 @@ Year,District,Taluka,Towns and cities where banks have offices,Classified Banks,
 2021,Kolhapur,Ajara,18.0,7,24.0
 2021,Kolhapur,Gadhinglaj,29.0,16,42.0
 2021,Kolhapur,Chandgad,23.0,7,30.0
+2022,Kolhapur,Shahuwadi,20.0,9,25.0
+2022,Kolhapur,Panhala,35.0,12,38.0
+2022,Kolhapur,Hatkanangale,44.0,26,100.0
+2022,Kolhapur,Shirol,37.0,20,68.0
+2022,Kolhapur,Karveer,30.0,36,228.0
+2022,Kolhapur,Gaganbavada,8.0,3,8.0
+2022,Kolhapur,Radhanagari,28.0,7,28.0
+2022,Kolhapur,Kagal,28.0,17,43.0
+2022,Kolhapur,Bhudargad,19.0,7,25.0
+2022,Kolhapur,Ajara,18.0,10,24.0
+2022,Kolhapur,Gadhinglaj,29.0,16,41.0
+2022,Kolhapur,Chandgad,23.0,8,30.0
+2023,Kolhapur,Shahuwadi,20.0,7,23.0
+2023,Kolhapur,Panhala,35.0,11,37.0
+2023,Kolhapur,Hatkanangale,44.0,26,102.0
+2023,Kolhapur,Shirol,37.0,20,68.0
+2023,Kolhapur,Karveer,30.0,38,230.0
+2023,Kolhapur,Gaganbavada,8.0,3,8.0
+2023,Kolhapur,Radhanagari,28.0,7,28.0
+2023,Kolhapur,Kagal,28.0,15,43.0
+2023,Kolhapur,Bhudargad,19.0,7,25.0
+2023,Kolhapur,Ajara,18.0,10,22.0
+2023,Kolhapur,Gadhinglaj,29.0,16,41.0
+2023,Kolhapur,Chandgad,23.0,8,30.0
+2024,Kolhapur,Shahuwadi,22.0,7,22.0
+2024,Kolhapur,Panhala,36.0,11,36.0
+2024,Kolhapur,Hatkanangale,106.0,27,106.0
+2024,Kolhapur,Shirol,67.0,19,67.0
+2024,Kolhapur,Karveer,233.0,35,233.0
+2024,Kolhapur,Gaganbavada,8.0,3,8.0
+2024,Kolhapur,Radhanagari,28.0,7,28.0
+2024,Kolhapur,Kagal,44.0,16,44.0
+2024,Kolhapur,Bhudargad,25.0,7,25.0
+2024,Kolhapur,Ajara,22.0,10,22.0
+2024,Kolhapur,Gadhinglaj,41.0,16,41.0
+2024,Kolhapur,Chandgad,30.0,8,30.0
 2011,Solapur,Karmala,15.0,6,26.0
 2011,Solapur,Madha,20.0,7,42.0
 2011,Solapur,Barsi,26.0,13,51.0
@@ -3603,6 +4623,39 @@ Year,District,Taluka,Towns and cities where banks have offices,Classified Banks,
 2021,Solapur,Mangalvedha,16.0,7,13.0
 2021,Solapur,South Solapur,23.0,7,14.0
 2021,Solapur,Akkalkot,16.0,10,19.0
+2022,Solapur,Karmala,18.0,10,19.0
+2022,Solapur,Madha,29.0,13,30.0
+2022,Solapur,Barshi,28.0,13,27.0
+2022,Solapur,North Solapur,41.0,31,88.0
+2022,Solapur,Mohol,28.0,12,18.0
+2022,Solapur,Pandharpur,28.0,16,38.0
+2022,Solapur,Malshiras,37.0,15,37.0
+2022,Solapur,Sangola,24.0,10,20.0
+2022,Solapur,Mangalvedha,16.0,7,13.0
+2022,Solapur,South Solapur,23.0,7,14.0
+2022,Solapur,Akkalkot,16.0,10,19.0
+2023,Solapur,Karmala,18.0,11,19.0
+2023,Solapur,Madha,29.0,14,31.0
+2023,Solapur,Barshi,28.0,10,32.0
+2023,Solapur,North Solapur,41.0,12,159.0
+2023,Solapur,Mohol,28.0,13,20.0
+2023,Solapur,Pandharpur,28.0,23,44.0
+2023,Solapur,Malshiras,37.0,15,43.0
+2023,Solapur,Sangola,24.0,15,21.0
+2023,Solapur,Mangalvedha,16.0,11,14.0
+2023,Solapur,South Solapur,23.0,19,23.0
+2023,Solapur,Akkalkot,16.0,15,21.0
+2024,Solapur,Karmala,11.0,12,25.0
+2024,Solapur,Madha,14.0,16,40.0
+2024,Solapur,Barshi,10.0,19,36.0
+2024,Solapur,North Solapur,12.0,31,109.0
+2024,Solapur,Mohol,13.0,14,24.0
+2024,Solapur,Pandharpur,23.0,20,52.0
+2024,Solapur,Malshiras,15.0,21,52.0
+2024,Solapur,Sangola,15.0,11,23.0
+2024,Solapur,Mangalvedha,11.0,8,18.0
+2024,Solapur,South Solapur,19.0,14,33.0
+2024,Solapur,Akkalkot,15.0,13,23.0
 2016,Mumbai Suburban,Adheri,1.0,42,1276.0
 2016,Mumbai Suburban,Borivali,,,
 2016,Mumbai Suburban,Kurla,,,
@@ -3621,3 +4674,12 @@ Year,District,Taluka,Towns and cities where banks have offices,Classified Banks,
 2021,Mumbai Suburban,Adheri,1.0,43,1368.0
 2021,Mumbai Suburban,Borivali,,,
 2021,Mumbai Suburban,Kurla,,,
+2022,Mumbai Suburban,Adheri,1.0,43,1386.0
+2022,Mumbai Suburban,Borivali,,,
+2022,Mumbai Suburban,Kurla,,,
+2023,Mumbai Suburban,Adheri,1.0,37,1409.0
+2023,Mumbai Suburban,Borivali,,,
+2023,Mumbai Suburban,Kurla,,,
+2024,Mumbai Suburban,Adheri,1.0,37,1435.0
+2024,Mumbai Suburban,Borivali,,,
+2024,Mumbai Suburban,Kurla,,,
