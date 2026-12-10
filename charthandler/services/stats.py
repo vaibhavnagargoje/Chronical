@@ -22,8 +22,10 @@ from charthandler.models import ChartTemplate
 from charthandler.views import _get_model_class
 
 TOTAL_VALUES = ('total', 'all')
+# Whole words only: "per" must not match "upper", "ratio" must not match "administration"
 NON_ADDITIVE = re.compile(
-    r'share|percent|pct|rate|ratio|average|avg|mean|per_|_per|density|index|literacy|proportion|growth', re.I
+    r'%|(?<![a-z])(?:shares?|percent(?:age)?s?|pct|rates?|ratios?|averages?|avg|mean|per|'
+    r'density|index|indices|literacy|proportions?|growth)(?![a-z])', re.I
 )
 MAX_OPTIONS = 40
 
@@ -86,8 +88,7 @@ def is_additive(template, column):
         return False
     if NON_ADDITIVE.search(column) or NON_ADDITIVE.search(series_labels(template).get(column, '')):
         return False
-    unit = axis_title(template, 'y').lower()
-    return not ('%' in unit or 'per ' in unit or 'rate' in unit or 'ratio' in unit or 'average' in unit)
+    return not NON_ADDITIVE.search(axis_title(template, 'y'))
 
 
 def resolve_filters(template, filters):
