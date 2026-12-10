@@ -5,7 +5,8 @@ One question → one answer, as a stream of (event, data) pairs for the browser:
   answer   {'text', 'sources', 'followups', 'grounded', 'model'}
   error    {'message': ...}
 
-Flow: retrieve with the page's scope → if nothing relevant on a first question,
+Flow: greetings and thanks get a direct reply (smalltalk.py) → otherwise
+retrieve with the page's scope → if nothing relevant on a first question,
 answer "not covered" without calling the LLM → otherwise let the model answer
 from those sources, calling tools for more passages or exact chart numbers →
 keep only citations of sources it was actually given.
@@ -16,7 +17,7 @@ from django.conf import settings
 
 from knowledge.retrieval import search
 
-from . import prompts
+from . import prompts, smalltalk
 from .grounding import NOT_COVERED, apply_citations, is_refusal, split_followups
 from .llm import LLMError, get_provider
 from .sources import SourceRegistry
@@ -47,9 +48,20 @@ def answer(question, scope, history, result):
     registry = SourceRegistry()
     runner = ToolRunner(scope, registry)
 
+    # "hello", "thanks", "what can you do?": answered directly, no search and no model call
+    small_talk = smalltalk.reply(question, scope)
+    if small_talk:
+        text, followups = small_talk
+        result.text, result.grounded = text, True
+        yield 'answer', {'text': text, 'sources': [], 'followups': followups, 'grounded': True, 'model': ''}
+        return
+
     yield 'status', {'text': 'Searching…'}
-    # A follow-up like "why did it drop?" needs the previous question to retrieve well
-    last_question = next((text for role, text in reversed(history) if role == 'user'), '')
+    # A follow-up like "why did it drop?" needs the previous question to retrieve well.
+    # Earlier greetings and thanks are not questions: they neither help the search nor
+    # switch off the "not covered" check below.
+    earlier_questions = [text for role, text in history if role == 'user' and not smalltalk.kind(text)]
+    last_question = earlier_questions[-1] if earlier_questions else ''
     query = f'{last_question}\n{question}' if last_question else question
     districts = scope.districts
     hits = search(
@@ -60,7 +72,7 @@ def answer(question, scope, history, result):
         boost_chapter=(scope.app, scope.chapter) if scope.chapter else None,
     )
     best = max((hit.similarity for hit in hits), default=0.0)
-    if not history and best < config['MIN_SIMILARITY']:
+    if not earlier_questions and best < config['MIN_SIMILARITY']:
         result.text, result.grounded = NOT_COVERED, True
         yield 'answer', {'text': NOT_COVERED, 'sources': [], 'followups': [], 'grounded': True, 'model': ''}
         return
