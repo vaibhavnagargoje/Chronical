@@ -223,10 +223,10 @@ class Command(StateScopedCommandMixin, BaseCommand):
                 'dataset_config': [
                     {'label': 'Hindu',     'backgroundColor': '#1a4570'},
                     {'label': 'Muslim',    'backgroundColor': '#e9ba5d'},
-                    {'label': 'Christian', 'backgroundColor': '#e46e53'},
-                    {'label': 'Sikh',      'backgroundColor': '#af7c50'},
+                    {'label': 'Buddhist', 'backgroundColor': '#e46e53'},
+                    {'label': 'Christian', 'backgroundColor': '#af7c50'},
                     {'label': 'Jain',      'backgroundColor': '#a59f9c'},
-                    {'label': 'Buddhist',  'backgroundColor': '#6cbde0'},
+                    {'label': 'Sikh',      'backgroundColor': '#6cbde0'},
                     {'label': 'Other',     'backgroundColor': '#757595'},
                     {'label': 'Not Stated','backgroundColor': '#478db8'},
                 ],
