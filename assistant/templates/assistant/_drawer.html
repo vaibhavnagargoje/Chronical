@@ -11,17 +11,33 @@
      data-chapter="{{ chapter.slug }}"
      data-logo="{% static 'img/cka-icon-logo.png' %}">
 
-  <button type="button" class="aid-launcher" data-aid-open aria-controls="aid-drawer" aria-expanded="false">
-    <span class="aid-launcher-logo"><img src="{% static 'img/cka-icon-logo.png' %}" alt="" width="25" height="16"></span>
-    <span>Ask IndianDistricts</span>
+  <button type="button" class="aid-launcher" data-aid-open aria-controls="aid-drawer" aria-expanded="false"
+          aria-label="Ask a question">
+    <span class="aid-launcher-logo"><img src="{% static 'img/cka-icon-logo.png' %}" alt="" width="30" height="19"></span>
+    <span class="aid-launcher-tip" aria-hidden="true">Ask a question</span>
   </button>
 
   <aside id="aid-drawer" class="aid-drawer" aria-label="Ask IndianDistricts">
     <header class="aid-header">
       <img class="aid-logo" src="{% static 'img/cka-icon-logo.png' %}" alt="" width="34" height="22">
-      <div class="aid-heading">
-        <h2>Ask IndianDistricts</h2>
-        <span class="aid-beta">Beta</span>
+      <div class="aid-header-scope">
+        {% if district %}
+          <div class="aid-segment" role="radiogroup" aria-label="Search in">
+            <button type="button" role="radio" class="aid-seg" data-scope="district" aria-checked="true" title="Search only in {{ district.name }}">
+              <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>
+              <span>{{ district.name }}</span>
+            </button>
+            <button type="button" role="radio" class="aid-seg aid-seg-all" data-scope="all" aria-checked="false" title="Search all districts">
+              <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm6.9 6h-2.9a15.7 15.7 0 0 0-1.4-3.6A8 8 0 0 1 18.9 8zM12 4a14 14 0 0 1 1.9 4h-3.8A14 14 0 0 1 12 4zM4.3 14a8.2 8.2 0 0 1 0-4h3.3a16.5 16.5 0 0 0 0 4zm.8 2h2.9a15.7 15.7 0 0 0 1.4 3.6A8 8 0 0 1 5.1 16zM8 8H5.1a8 8 0 0 1 4.3-3.6A15.7 15.7 0 0 0 8 8zm4 12a14 14 0 0 1-1.9-4h3.8A14 14 0 0 1 12 20zm2.3-6H9.7a14.7 14.7 0 0 1 0-4h4.6a14.7 14.7 0 0 1 0 4zm.3 5.6a15.7 15.7 0 0 0 1.4-3.6h2.9a8 8 0 0 1-4.3 3.6zm1.8-5.6a16.5 16.5 0 0 0 0-4h3.3a8.2 8.2 0 0 1 0 4z"/></svg>
+              <span>All</span>
+            </button>
+          </div>
+        {% else %}
+          <span class="aid-scope-fixed">
+            <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm6.9 6h-2.9a15.7 15.7 0 0 0-1.4-3.6A8 8 0 0 1 18.9 8zM12 4a14 14 0 0 1 1.9 4h-3.8A14 14 0 0 1 12 4zM4.3 14a8.2 8.2 0 0 1 0-4h3.3a16.5 16.5 0 0 0 0 4zm.8 2h2.9a15.7 15.7 0 0 0 1.4 3.6A8 8 0 0 1 5.1 16zM8 8H5.1a8 8 0 0 1 4.3-3.6A15.7 15.7 0 0 0 8 8zm4 12a14 14 0 0 1-1.9-4h3.8A14 14 0 0 1 12 20zm2.3-6H9.7a14.7 14.7 0 0 1 0-4h4.6a14.7 14.7 0 0 1 0 4zm.3 5.6a15.7 15.7 0 0 0 1.4-3.6h2.9a8 8 0 0 1-4.3 3.6zm1.8-5.6a16.5 16.5 0 0 0 0-4h3.3a8.2 8.2 0 0 1 0 4z"/></svg>
+            All districts
+          </span>
+        {% endif %}
       </div>
       <button type="button" class="aid-icon-btn" data-aid-new title="New chat" aria-label="New chat">
         <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M19 13h-6v6h-2v-6H5v-2h6V5h2v6h6z"/></svg>
@@ -30,27 +46,6 @@
         <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M18.3 5.7 12 12l6.3 6.3-1.4 1.4L10.6 13.4 4.3 19.7l-1.4-1.4L9.2 12 2.9 5.7l1.4-1.4 6.3 6.3 6.3-6.3z"/></svg>
       </button>
     </header>
-
-    <div class="aid-scope">
-      <span class="aid-scope-label">Search in</span>
-      {% if district %}
-        <div class="aid-segment" role="radiogroup" aria-label="Search in">
-          <button type="button" role="radio" class="aid-seg" data-scope="district" aria-checked="true">
-            <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path fill="currentColor" d="M12 2a7 7 0 0 0-7 7c0 5.2 7 13 7 13s7-7.8 7-13a7 7 0 0 0-7-7zm0 9.5A2.5 2.5 0 1 1 12 6.5a2.5 2.5 0 0 1 0 5z"/></svg>
-            <span>{{ district.name }}</span>
-          </button>
-          <button type="button" role="radio" class="aid-seg" data-scope="all" aria-checked="false">
-            <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm6.9 6h-2.9a15.7 15.7 0 0 0-1.4-3.6A8 8 0 0 1 18.9 8zM12 4a14 14 0 0 1 1.9 4h-3.8A14 14 0 0 1 12 4zM4.3 14a8.2 8.2 0 0 1 0-4h3.3a16.5 16.5 0 0 0 0 4zm.8 2h2.9a15.7 15.7 0 0 0 1.4 3.6A8 8 0 0 1 5.1 16zM8 8H5.1a8 8 0 0 1 4.3-3.6A15.7 15.7 0 0 0 8 8zm4 12a14 14 0 0 1-1.9-4h3.8A14 14 0 0 1 12 20zm2.3-6H9.7a14.7 14.7 0 0 1 0-4h4.6a14.7 14.7 0 0 1 0 4zm.3 5.6a15.7 15.7 0 0 0 1.4-3.6h2.9a8 8 0 0 1-4.3 3.6zm1.8-5.6a16.5 16.5 0 0 0 0-4h3.3a8.2 8.2 0 0 1 0 4z"/></svg>
-            <span>All</span>
-          </button>
-        </div>
-      {% else %}
-        <span class="aid-scope-fixed">
-          <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path fill="currentColor" d="M12 2a10 10 0 1 0 0 20 10 10 0 0 0 0-20zm6.9 6h-2.9a15.7 15.7 0 0 0-1.4-3.6A8 8 0 0 1 18.9 8zM12 4a14 14 0 0 1 1.9 4h-3.8A14 14 0 0 1 12 4zM4.3 14a8.2 8.2 0 0 1 0-4h3.3a16.5 16.5 0 0 0 0 4zm.8 2h2.9a15.7 15.7 0 0 0 1.4 3.6A8 8 0 0 1 5.1 16zM8 8H5.1a8 8 0 0 1 4.3-3.6A15.7 15.7 0 0 0 8 8zm4 12a14 14 0 0 1-1.9-4h3.8A14 14 0 0 1 12 20zm2.3-6H9.7a14.7 14.7 0 0 1 0-4h4.6a14.7 14.7 0 0 1 0 4zm.3 5.6a15.7 15.7 0 0 0 1.4-3.6h2.9a8 8 0 0 1-4.3 3.6zm1.8-5.6a16.5 16.5 0 0 0 0-4h3.3a8.2 8.2 0 0 1 0 4z"/></svg>
-          All districts
-        </span>
-      {% endif %}
-    </div>
 
     <div class="aid-body" data-aid-scroll>
       <div class="aid-welcome" data-aid-welcome>
@@ -77,7 +72,7 @@
         <svg viewBox="0 0 24 24" width="18" height="18" aria-hidden="true"><path fill="currentColor" d="M3.4 20.4 21 12 3.4 3.6 3.4 10l12.6 2-12.6 2z"/></svg>
       </button>
     </form>
-    <p class="aid-disclaimer">Answers are based only on IndianDistricts datasets.</p>
+    <p class="aid-disclaimer">Beta · Answers are based only on IndianDistricts datasets.</p>
   </aside>
 
   <script>
